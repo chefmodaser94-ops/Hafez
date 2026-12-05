@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -8,10 +9,10 @@
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Google Fonts: Cairo & Tajawal (UI) + Amiri & Scheherazade New (Madinah Mushaf) -->
+  <!-- Google Fonts: Cairo (UI) + Amiri & Amiri Quran (Madinah Mushaf) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800;900&family=Scheherazade+New:wght@400;700&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 
   <script>
     tailwind.config = {
@@ -19,20 +20,20 @@
       theme: {
         extend: {
           colors: {
-            emeraldMain: '#0b5338',
-            emeraldDeep: '#083d29',
-            emeraldLight: '#136b4a',
-            goldWarm: '#d4a843',
-            goldBright: '#e6be5a',
-            ivoryBg: '#faf7f0',
-            parchment: '#f3ece0',
-            darkBg: '#071711',
-            darkCard: '#0e241c',
-            darkSurface: '#143026'
+            emeraldMain: '#0f4c3a',
+            emeraldLight: '#145a44',
+            emeraldDeep: '#0a3629',
+            goldWarm: '#d4a234',
+            goldDeep: '#c59224',
+            ivoryBg: '#fdfaf0',
+            parchment: '#f5efdc',
+            darkBg: '#071712',
+            darkCard: '#0e241d',
+            darkSurface: '#143127'
           },
           fontFamily: {
-            sans: ['Cairo', 'Tajawal', 'sans-serif'],
-            quran: ['Scheherazade New', 'Amiri', 'serif']
+            sans: ['Cairo', 'sans-serif'],
+            quran: ['Amiri Quran', 'Amiri', 'serif']
           }
         }
       }
@@ -42,62 +43,62 @@
   <style>
     * { -webkit-tap-highlight-color: transparent; box-sizing: border-box; }
     body {
-      font-family: 'Cairo', 'Tajawal', sans-serif;
-      background-color: #faf7f0;
+      font-family: 'Cairo', sans-serif;
+      background-color: #fdfaf0;
       color: #162a21;
       overflow-x: hidden;
     }
     .dark body {
-      background-color: #071711;
-      color: #f3efe4;
+      background-color: #071712;
+      color: #f4efe2;
     }
 
-    /* Madinah Mushaf Ornate Page Frame */
+    /* Ornate Madinah Mushaf Page Frame */
     .mushaf-frame {
-      background: linear-gradient(180deg, #fffdf8 0%, #f9f2e1 100%);
-      border: 3px solid #0b5338;
+      background: linear-gradient(180deg, #fffdf7 0%, #f5efdc 100%);
+      border: 3px solid #0f4c3a;
       box-shadow:
-        inset 0 0 0 3px #f9f2e1,
-        inset 0 0 0 5px #d4a843,
-        0 12px 32px rgba(8, 61, 41, 0.14);
+        inset 0 0 0 3px #f5efdc,
+        inset 0 0 0 5px #d4a234,
+        0 14px 36px rgba(15, 76, 58, 0.14);
       position: relative;
     }
     .dark .mushaf-frame {
-      background: linear-gradient(180deg, #0e241c 0%, #091a14 100%);
-      border-color: #d4a843;
+      background: linear-gradient(180deg, #0e241d 0%, #091a14 100%);
+      border-color: #d4a234;
       box-shadow:
         inset 0 0 0 3px #091a14,
-        inset 0 0 0 5px rgba(212, 168, 67, 0.45),
-        0 12px 32px rgba(0, 0, 0, 0.5);
+        inset 0 0 0 5px rgba(212, 162, 52, 0.45),
+        0 14px 36px rgba(0, 0, 0, 0.5);
     }
 
-    /* Ornate Parchment Card for Welcome Letter */
+    /* Ornate Parchment Welcome Letter */
     .parchment-letter {
-      background: radial-gradient(circle at top, #fffdf7 0%, #f7efdc 100%);
-      border: 3px solid #0b5338;
+      background: radial-gradient(circle at top, #fffdf7 0%, #f5efdc 100%);
+      border: 3px solid #0f4c3a;
       box-shadow:
-        inset 0 0 0 4px #f7efdc,
-        inset 0 0 0 6px #d4a843,
-        0 20px 50px rgba(8, 61, 41, 0.35);
+        inset 0 0 0 4px #f5efdc,
+        inset 0 0 0 6px #d4a234,
+        0 20px 55px rgba(10, 54, 41, 0.35);
     }
     .dark .parchment-letter {
-      background: radial-gradient(circle at top, #112b21 0%, #0a1b14 100%);
-      border-color: #d4a843;
+      background: radial-gradient(circle at top, #122d24 0%, #0a1b15 100%);
+      border-color: #d4a234;
       box-shadow:
-        inset 0 0 0 4px #0a1b14,
-        inset 0 0 0 6px rgba(230, 190, 90, 0.5),
-        0 20px 50px rgba(0, 0, 0, 0.65);
+        inset 0 0 0 4px #0a1b15,
+        inset 0 0 0 6px rgba(212, 162, 52, 0.5),
+        0 20px 55px rgba(0, 0, 0, 0.65);
     }
 
     .surah-banner {
-      background: linear-gradient(90deg, rgba(212,168,67,0.16) 0%, rgba(230,190,90,0.38) 50%, rgba(212,168,67,0.16) 100%);
-      border: 1.5px solid #d4a843;
+      background: linear-gradient(90deg, rgba(212,162,52,0.14) 0%, rgba(212,162,52,0.36) 50%, rgba(212,162,52,0.14) 100%);
+      border: 1.5px solid #d4a234;
       border-radius: 9999px;
     }
 
     .mushaf-text-flow {
-      font-family: 'Scheherazade New', 'Amiri', serif;
-      line-height: 2.35;
+      font-family: 'Amiri Quran', 'Amiri', serif;
+      line-height: 2.45;
       text-align: justify;
       text-align-last: center;
     }
@@ -108,39 +109,39 @@
       padding: 2px 3px;
       transition: background-color 0.2s ease, color 0.2s ease;
     }
-    .ayah-span:hover { background-color: rgba(212, 168, 67, 0.16); }
+    .ayah-span:hover { background-color: rgba(212, 162, 52, 0.16); }
     .ayah-span.active-ayah {
-      background-color: rgba(212, 168, 67, 0.32);
-      color: #083d29;
+      background-color: rgba(212, 162, 52, 0.34);
+      color: #0a3629;
     }
     .dark .ayah-span.active-ayah {
-      background-color: rgba(212, 168, 67, 0.28);
+      background-color: rgba(212, 162, 52, 0.28);
       color: #fef3c7;
     }
 
     .word-token {
       display: inline;
-      border-radius: 5px;
+      border-radius: 6px;
       padding: 0 2px;
       transition: all 0.22s ease;
     }
     .word-token.masked {
       color: transparent !important;
-      background-color: rgba(11, 83, 56, 0.11);
-      border-bottom: 1.5px dashed rgba(11, 83, 56, 0.32);
+      background-color: rgba(15, 76, 58, 0.11);
+      border-bottom: 1.5px dashed rgba(15, 76, 58, 0.35);
       user-select: none;
       cursor: pointer;
     }
     .dark .word-token.masked {
-      background-color: rgba(212, 168, 67, 0.13);
-      border-bottom-color: rgba(212, 168, 67, 0.35);
+      background-color: rgba(212, 162, 52, 0.14);
+      border-bottom-color: rgba(212, 162, 52, 0.38);
     }
     .word-token.current-target {
-      background-color: rgba(230, 190, 90, 0.32);
-      border-bottom: 2px solid #d4a843;
+      background-color: rgba(212, 162, 52, 0.32);
+      border-bottom: 2px solid #d4a234;
     }
     .word-token.revealed {
-      color: #083d29;
+      color: #0a3629;
       animation: fadeWord 0.28s ease-out;
     }
     .dark .word-token.revealed { color: #e8f5ef; }
@@ -156,7 +157,7 @@
     .ayah-end-symbol {
       display: inline-block;
       font-family: 'Amiri', serif;
-      color: #0b5338;
+      color: #0f4c3a;
       font-weight: 700;
       margin: 0 3px;
       font-size: 0.88em;
@@ -174,7 +175,13 @@
     }
     .mic-recording { animation: micPulse 1.35s infinite; }
 
-    /* Subtle Celebration Confetti / Sparkles */
+    @keyframes gentleShake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-5px); }
+      75% { transform: translateX(5px); }
+    }
+    .shake-error { animation: gentleShake 0.3s ease-in-out; }
+
     @keyframes floatSparkle {
       0% { transform: translateY(0) scale(0.8) rotate(0deg); opacity: 0; }
       20% { opacity: 1; }
@@ -187,62 +194,104 @@
     }
 
     ::-webkit-scrollbar { width: 5px; height: 5px; }
-    ::-webkit-scrollbar-thumb { background: rgba(11, 83, 56, 0.28); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb { background: rgba(15, 76, 58, 0.28); border-radius: 999px; }
   </style>
 </head>
 <body class="min-h-screen transition-colors duration-200">
 
   <!-- ==================== TOAST NOTIFICATION ==================== -->
-  <div id="toast" class="fixed top-4 left-1/2 -translate-x-1/2 z-[120] hidden px-5 py-3 rounded-2xl shadow-xl text-sm font-bold text-white bg-emeraldDeep border border-goldWarm/70 max-w-[92vw] text-center"></div>
+  <div id="toast" class="fixed top-4 left-1/2 -translate-x-1/2 z-[150] hidden px-5 py-3 rounded-2xl shadow-xl text-sm font-bold text-white bg-emeraldDeep border border-goldWarm/80 max-w-[92vw] text-center"></div>
+
+  <!-- ==================== FULL-SCREEN CLEAN ONBOARDING (ZERO HARDCODED DATA) ==================== -->
+  <section id="onboardingView" class="hidden min-h-screen flex items-center justify-center p-4 bg-ivoryBg dark:bg-darkBg">
+    <div class="parchment-letter rounded-3xl max-w-lg w-full p-6 sm:p-8 space-y-5">
+      <div class="text-center space-y-2">
+        <div class="w-16 h-16 rounded-2xl bg-emeraldMain text-goldWarm text-3xl flex items-center justify-center mx-auto shadow-lg border-2 border-goldWarm">📖</div>
+        <h1 class="text-2xl sm:text-3xl font-black text-emeraldMain dark:text-goldWarm">مُتْقِن — مصحف التسميع</h1>
+        <p class="text-xs sm:text-sm font-bold text-gray-600 dark:text-gray-300 leading-relaxed">
+          كراسة التحفيظ والمتابعة التفاعلية بمصحف المدينة المنورة.<br />
+          أنشئ خطتك الخاصة الآن، ويمكنك إضافة أكثر من خطة لعدة حفاظ على نفس الجهاز.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-3 gap-2 text-center text-[11px] font-bold">
+        <div class="p-2.5 rounded-2xl bg-white/80 dark:bg-darkSurface border border-goldWarm/35">
+          <div class="text-lg mb-0.5">📖</div>
+          <div class="text-emeraldMain dark:text-goldWarm">مصحف المدينة</div>
+        </div>
+        <div class="p-2.5 rounded-2xl bg-white/80 dark:bg-darkSurface border border-goldWarm/35">
+          <div class="text-lg mb-0.5">🎙️</div>
+          <div class="text-emeraldMain dark:text-goldWarm">حفظ وتسميع</div>
+        </div>
+        <div class="p-2.5 rounded-2xl bg-white/80 dark:bg-darkSurface border border-goldWarm/35">
+          <div class="text-lg mb-0.5">👥</div>
+          <div class="text-emeraldMain dark:text-goldWarm">عدة خطط وأسماء</div>
+        </div>
+      </div>
+
+      <div class="space-y-2.5">
+        <button onclick="openPlanFormModal('create')" class="w-full py-3.5 rounded-2xl bg-gradient-to-l from-emeraldMain to-emeraldLight hover:brightness-110 text-white font-black text-base shadow-lg border border-goldWarm/60 transition active:scale-[0.98]">
+          ✨ إنشاء خطتي الأولى الآن
+        </button>
+        <label class="w-full py-2.5 rounded-2xl bg-white/70 dark:bg-darkSurface border border-goldWarm/40 text-emeraldMain dark:text-goldWarm font-bold text-xs flex items-center justify-center gap-2 cursor-pointer hover:bg-parchment transition">
+          <span>📥 استيراد نسخة احتياطية سابقة (JSON)</span>
+          <input type="file" accept="application/json" onchange="importBackupJSON(event)" class="hidden" />
+        </label>
+      </div>
+    </div>
+  </section>
 
   <!-- ==================== TOP APP HEADER ==================== -->
-  <header id="mainHeader" class="sticky top-0 z-40 bg-emeraldMain text-white shadow-md border-b-2 border-goldWarm/70">
-    <div class="max-w-2xl mx-auto px-3.5 py-3 flex items-center justify-between gap-2">
-      <div class="flex items-center gap-2.5 min-w-0">
-        <div class="w-10 h-10 rounded-xl bg-white/10 border border-goldWarm/60 flex items-center justify-center text-xl shrink-0">📖</div>
+  <header id="mainHeader" class="hidden sticky top-0 z-40 bg-emeraldMain text-white shadow-md border-b-2 border-goldWarm/70">
+    <div class="max-w-2xl mx-auto px-3.5 py-2.5 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-white/10 border border-goldWarm/60 flex items-center justify-center text-lg shrink-0">📖</div>
         <div class="min-w-0">
-          <h1 class="text-base sm:text-lg font-extrabold tracking-tight leading-tight truncate">مُتْقِن — مصحف التسميع</h1>
-          <p class="text-[11px] text-goldBright font-semibold truncate">كراسة التحفيظ والمتابعة التفاعلية</p>
+          <h1 class="text-sm sm:text-base font-extrabold tracking-tight leading-tight truncate">مُتْقِن — مصحف التسميع</h1>
+          <p class="text-[10px] text-amber-200 font-semibold truncate">كراسة التحفيظ والمتابعة التفاعلية</p>
         </div>
       </div>
 
       <div class="flex items-center gap-1.5 shrink-0">
-        <button onclick="openWelcomeLetter()" title="رسالتي الترحيبية" class="px-2.5 h-10 rounded-xl bg-white/10 hover:bg-white/20 border border-goldWarm/40 flex items-center gap-1 text-xs font-bold text-goldBright transition">
-          <span>📜</span>
-          <span class="hidden sm:inline">رسالتي</span>
+        <!-- Prominent Active Learner / Plan Switcher Pill -->
+        <button onclick="openPlansManagerModal()" class="flex items-center gap-1.5 px-2.5 h-9 rounded-xl bg-white/15 hover:bg-white/25 border border-goldWarm/70 text-xs font-extrabold text-amber-100 max-w-[140px] sm:max-w-[180px] transition">
+          <span>👥</span>
+          <span id="headerActiveName" class="truncate">الخطط</span>
+          <span class="text-[10px] opacity-80">▾</span>
         </button>
-        <button id="darkModeBtn" onclick="toggleDarkMode()" title="الوضع الليلي" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 flex items-center justify-center text-base transition">🌙</button>
-        <button onclick="openProfileModal()" title="إعدادات الخطة والحساب" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 flex items-center justify-center text-base transition">👤</button>
+
+        <button onclick="openWelcomeLetter()" title="رسالتي الترحيبية" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 border border-goldWarm/40 flex items-center justify-center text-sm transition">📜</button>
+        <button id="darkModeBtn" onclick="toggleDarkMode()" title="الوضع الليلي" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 flex items-center justify-center text-sm transition">🌙</button>
       </div>
     </div>
   </header>
 
   <!-- ==================== DASHBOARD VIEW ==================== -->
-  <main id="dashboardView" class="max-w-2xl mx-auto px-3.5 py-4 space-y-4 pb-12">
+  <main id="dashboardView" class="hidden max-w-2xl mx-auto px-3.5 py-4 space-y-4 pb-12">
 
-    <!-- 1. Profile & Stats Card -->
-    <section class="bg-white dark:bg-darkCard rounded-3xl p-4 sm:p-5 shadow-sm border border-goldWarm/30">
+    <!-- 1. Learner Summary Card -->
+    <section class="bg-white dark:bg-darkCard rounded-3xl p-4 sm:p-5 shadow-sm border border-goldWarm/35">
       <div class="flex items-start justify-between gap-2 mb-3">
         <div class="min-w-0">
-          <h2 id="greetingText" class="text-lg sm:text-xl font-extrabold text-emeraldMain dark:text-goldBright truncate">مرحباً يا ...</h2>
+          <h2 id="greetingText" class="text-lg sm:text-xl font-black text-emeraldMain dark:text-goldWarm truncate"></h2>
           <div class="flex flex-wrap items-center gap-2 mt-1">
-            <span id="genderAgeBadge" class="inline-block text-xs font-bold px-2.5 py-0.5 rounded-full bg-parchment dark:bg-darkSurface text-emeraldDeep dark:text-amber-200 border border-goldWarm/40">حافظ • ٣٢ سنة</span>
-            <span id="wirdTimeBadge" class="text-xs text-gray-500 dark:text-gray-400 font-semibold">وقت الورد: مساءً</span>
+            <span id="genderAgeBadge" class="inline-block text-xs font-bold px-2.5 py-0.5 rounded-full bg-parchment dark:bg-darkSurface text-emeraldDeep dark:text-amber-200 border border-goldWarm/40"></span>
+            <span id="wirdTimeBadge" class="text-xs text-gray-500 dark:text-gray-400 font-semibold"></span>
           </div>
-          <p id="planSummaryText" class="text-xs text-gray-600 dark:text-gray-300 mt-1.5 leading-relaxed"></p>
+          <p id="planSummaryText" class="text-xs text-gray-600 dark:text-gray-300 mt-1.5 leading-relaxed font-semibold"></p>
         </div>
 
         <div class="flex flex-col gap-1.5 shrink-0">
-          <button onclick="generateAchievementCard()" class="flex items-center justify-center gap-1 px-3 py-2 rounded-2xl bg-parchment dark:bg-darkSurface hover:bg-amber-100/70 border border-goldWarm/50 text-xs font-bold text-emeraldDeep dark:text-goldBright shadow-sm transition">
+          <button onclick="openAchievementModal()" class="flex items-center justify-center gap-1 px-3 py-1.5 rounded-xl bg-parchment dark:bg-darkSurface hover:bg-amber-100/70 border border-goldWarm/50 text-xs font-bold text-emeraldDeep dark:text-goldWarm shadow-sm transition">
             <span>🏆</span><span>كارت الإنجاز</span>
           </button>
-          <button onclick="openWelcomeLetter()" class="flex items-center justify-center gap-1 px-3 py-1.5 rounded-xl bg-emeraldMain/10 dark:bg-emeraldMain/30 border border-emeraldMain/25 text-[11px] font-bold text-emeraldMain dark:text-emerald-200 transition">
-            <span>📜</span><span>رسالتي الترحيبية</span>
+          <button onclick="openPlansManagerModal()" class="flex items-center justify-center gap-1 px-3 py-1.5 rounded-xl bg-emeraldMain/10 dark:bg-emeraldMain/30 border border-emeraldMain/25 text-[11px] font-bold text-emeraldMain dark:text-emerald-200 transition">
+            <span>👥</span><span>الخطط والحفاظ</span>
           </button>
         </div>
       </div>
 
-      <!-- 4 Stat Boxes -->
+      <!-- 4 Stat Tiles -->
       <div class="grid grid-cols-4 gap-2 my-3">
         <div class="bg-ivoryBg dark:bg-darkSurface rounded-2xl p-2.5 text-center border border-goldWarm/25">
           <div id="statDaysDone" class="text-lg font-black text-emeraldMain dark:text-emerald-300">٠</div>
@@ -266,7 +315,7 @@
       <div class="mt-2">
         <div class="flex items-center justify-between text-xs font-bold mb-1.5">
           <span class="text-emeraldDeep dark:text-gray-200">نسبة إنجاز الخطة</span>
-          <span id="progressLabel" class="text-emeraldMain dark:text-goldBright">٠%</span>
+          <span id="progressLabel" class="text-emeraldMain dark:text-goldWarm">٠%</span>
         </div>
         <div class="w-full h-2.5 bg-parchment dark:bg-darkBg rounded-full overflow-hidden border border-goldWarm/25">
           <div id="progressBar" class="h-full bg-gradient-to-l from-emeraldMain to-goldWarm rounded-full transition-all duration-500" style="width: 0%"></div>
@@ -275,9 +324,9 @@
     </section>
 
     <!-- 2. Today's Wird Card (ورد اليوم) -->
-    <section class="rounded-3xl p-5 text-white shadow-lg border-2 border-goldWarm/65 relative overflow-hidden" style="background: linear-gradient(135deg, #0b5338 0%, #083d29 100%);">
+    <section class="rounded-3xl p-5 text-white shadow-lg border-2 border-goldWarm/70 relative overflow-hidden" style="background: linear-gradient(135deg, #0f4c3a 0%, #0a3629 100%);">
       <div class="flex items-center justify-between gap-2 mb-3">
-        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 border border-goldWarm/50 text-xs font-bold text-goldBright">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 border border-goldWarm/50 text-xs font-bold text-amber-200">
           <span>📌</span>
           <span id="todayDateLabel">ورد اليوم</span>
         </span>
@@ -285,24 +334,24 @@
       </div>
 
       <div class="mb-4">
-        <div id="todayPageTitle" class="text-3xl font-black text-white tracking-tight">ص ٥٩٨</div>
-        <p id="todaySubtitle" class="text-xs text-emerald-100/90 mt-1">احفظ الورد بمصحف المدينة المنورة بأصوات الشيوخ ثم سمّعه لتسجيل الإنجاز</p>
+        <div id="todayPageTitle" class="text-3xl font-black text-white tracking-tight">ص ١</div>
+        <p class="text-xs text-emerald-100/90 mt-1">احفظ الورد بمصحف المدينة المنورة بأصوات الشيوخ ثم سمّعه لتسجيل الإنجاز</p>
       </div>
 
-      <!-- Two Prominent Side-by-Side Action Buttons -->
+      <!-- Two Prominent Side-by-Side Buttons -->
       <div class="grid grid-cols-2 gap-2.5">
-        <button onclick="openTodayWird('memorize')" class="flex items-center justify-center gap-2 py-3.5 px-3 rounded-2xl bg-white/15 hover:bg-white/25 border-2 border-goldBright/80 text-white font-extrabold text-sm shadow-md transition active:scale-[0.98]">
+        <button onclick="openTodayWird('memorize')" class="flex items-center justify-center gap-2 py-3.5 px-3 rounded-2xl bg-white/15 hover:bg-white/25 border-2 border-goldWarm text-white font-extrabold text-sm shadow-md transition active:scale-[0.98]">
           <span class="text-lg">📖</span>
           <span>حفظ الورد</span>
         </button>
-        <button onclick="openTodayWird('recite')" class="flex items-center justify-center gap-2 py-3.5 px-3 rounded-2xl bg-gradient-to-l from-goldWarm to-goldBright hover:brightness-105 text-emeraldDeep font-extrabold text-sm shadow-md transition active:scale-[0.98]">
+        <button onclick="openTodayWird('recite')" class="flex items-center justify-center gap-2 py-3.5 px-3 rounded-2xl bg-gradient-to-l from-goldDeep to-goldWarm hover:brightness-105 text-emeraldDeep font-extrabold text-sm shadow-md transition active:scale-[0.98]">
           <span class="text-lg">🎙️</span>
           <span>تسميع الورد</span>
         </button>
       </div>
     </section>
 
-    <!-- 3. Quick Action Cards -->
+    <!-- 3. Quick Utility Cards -->
     <section class="grid grid-cols-2 gap-3">
       <button onclick="openMistakesModal()" class="bg-white dark:bg-darkCard rounded-2xl p-3.5 shadow-sm border border-goldWarm/30 flex items-center justify-between gap-2 text-right hover:border-goldWarm transition">
         <div>
@@ -317,19 +366,19 @@
       <button onclick="openFreeStudyModal()" class="bg-white dark:bg-darkCard rounded-2xl p-3.5 shadow-sm border border-goldWarm/30 flex items-center justify-between gap-2 text-right hover:border-goldWarm transition">
         <div>
           <div class="font-extrabold text-sm text-emeraldDeep dark:text-white flex items-center gap-1.5">
-            <span>✨</span><span>تسميع حر</span>
+            <span>✨</span><span>حفظ وتسميع حر</span>
           </div>
-          <p class="text-[11px] text-gray-500 dark:text-gray-400 mt-0.5">سورة / صفحة / جزء</p>
+          <p class="text-[11px] text-gray-500 dark:text-gray-400 mt-0.5">أي سورة أو صفحة</p>
         </div>
         <span class="text-xl shrink-0">📖</span>
       </button>
     </section>
 
-    <!-- 4. Calendar & Dated Plan Schedule -->
-    <section class="bg-white dark:bg-darkCard rounded-3xl p-4 shadow-sm border border-goldWarm/30">
+    <!-- 4. Plan Schedule Section (Calendar + Date List) -->
+    <section class="bg-white dark:bg-darkCard rounded-3xl p-4 shadow-sm border border-goldWarm/35">
       <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-        <h3 class="text-base font-extrabold text-emeraldMain dark:text-goldBright flex items-center gap-2">
-          <span>📅</span><span>جدول المتابعة بالتاريخ والتقويم</span>
+        <h3 class="text-base font-extrabold text-emeraldMain dark:text-goldWarm flex items-center gap-2">
+          <span>📅</span><span>جدول الخطة بالتاريخ</span>
         </h3>
 
         <div class="inline-flex bg-parchment dark:bg-darkSurface p-1 rounded-xl border border-goldWarm/30">
@@ -338,12 +387,12 @@
         </div>
       </div>
 
-      <!-- A. Monthly Calendar View -->
+      <!-- A. Interactive Monthly Calendar -->
       <div id="calendarViewContainer">
         <div class="flex items-center justify-between mb-3 bg-ivoryBg dark:bg-darkSurface px-3 py-2 rounded-2xl border border-goldWarm/25">
-          <button onclick="changeCalendarMonth(-1)" class="px-3 py-1.5 rounded-xl bg-white dark:bg-darkCard border border-goldWarm/30 text-xs font-bold text-emeraldMain dark:text-goldBright">السابق</button>
-          <div id="calendarMonthTitle" class="text-sm font-extrabold text-emeraldDeep dark:text-white">ديسمبر ٢٠٢٦</div>
-          <button onclick="changeCalendarMonth(1)" class="px-3 py-1.5 rounded-xl bg-white dark:bg-darkCard border border-goldWarm/30 text-xs font-bold text-emeraldMain dark:text-goldBright">التالي</button>
+          <button onclick="changeCalendarMonth(-1)" class="px-3 py-1.5 rounded-xl bg-white dark:bg-darkCard border border-goldWarm/30 text-xs font-bold text-emeraldMain dark:text-goldWarm">السابق</button>
+          <div id="calendarMonthTitle" class="text-sm font-extrabold text-emeraldDeep dark:text-white"></div>
+          <button onclick="changeCalendarMonth(1)" class="px-3 py-1.5 rounded-xl bg-white dark:bg-darkCard border border-goldWarm/30 text-xs font-bold text-emeraldMain dark:text-goldWarm">التالي</button>
         </div>
 
         <div class="grid grid-cols-7 gap-1 text-center text-[11px] font-bold text-gray-500 dark:text-gray-400 mb-1.5">
@@ -352,25 +401,25 @@
 
         <div id="calendarGrid" class="grid grid-cols-7 gap-1"></div>
 
-        <!-- Legend -->
+        <!-- Status Legend -->
         <div class="flex flex-wrap items-center justify-center gap-3 mt-3 text-[11px] font-semibold text-gray-600 dark:text-gray-400">
           <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-emeraldMain inline-block"></span> مكتمل</span>
-          <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-amber-100 border-2 border-goldWarm inline-block"></span> ورد اليوم</span>
-          <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-rose-100 border border-rose-400 inline-block"></span> فائت</span>
+          <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-amber-100 border-2 border-goldWarm inline-block"></span> اليوم</span>
+          <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-amber-50 border border-amber-400 inline-block"></span> فائت</span>
           <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-parchment border border-goldWarm/40 inline-block"></span> قادم</span>
         </div>
 
-        <!-- Selected Date Drawer/Panel -->
-        <div id="calendarSelectedPanel" class="hidden mt-3 p-3.5 rounded-2xl bg-ivoryBg dark:bg-darkSurface border-2 border-goldWarm/55 space-y-3">
+        <!-- Quick Action Sheet for Clicked Date -->
+        <div id="calendarSelectedPanel" class="hidden mt-3 p-3.5 rounded-2xl bg-ivoryBg dark:bg-darkSurface border-2 border-goldWarm/60 space-y-3">
           <div class="flex items-center justify-between gap-2">
             <div>
-              <div id="selDateTitle" class="text-sm font-extrabold text-emeraldMain dark:text-goldBright"></div>
+              <div id="selDateTitle" class="text-sm font-extrabold text-emeraldMain dark:text-goldWarm"></div>
               <div id="selDateMeta" class="text-xs text-gray-600 dark:text-gray-300 mt-0.5"></div>
             </div>
             <span id="selDateStatus" class="px-2.5 py-1 rounded-full text-[11px] font-bold"></span>
           </div>
           <div class="grid grid-cols-3 gap-2">
-            <button id="selMemoBtn" class="py-2.5 px-2 rounded-xl bg-white dark:bg-darkCard border border-emeraldMain/40 dark:border-goldWarm/50 text-emeraldMain dark:text-goldBright font-bold text-xs flex items-center justify-center gap-1">
+            <button id="selMemoBtn" class="py-2.5 px-2 rounded-xl bg-white dark:bg-darkCard border border-emeraldMain/40 dark:border-goldWarm/50 text-emeraldMain dark:text-goldWarm font-bold text-xs flex items-center justify-center gap-1">
               <span>📖</span><span>حفظ الورد</span>
             </button>
             <button id="selReciteBtn" class="py-2.5 px-2 rounded-xl bg-emeraldMain text-white font-bold text-xs flex items-center justify-center gap-1">
@@ -383,7 +432,7 @@
         </div>
       </div>
 
-      <!-- B. Dated List View -->
+      <!-- B. Date List View -->
       <div id="listViewContainer" class="hidden space-y-3">
         <div class="flex items-center justify-between gap-2">
           <div class="inline-flex bg-parchment dark:bg-darkSurface p-1 rounded-xl border border-goldWarm/25">
@@ -391,13 +440,13 @@
             <button id="filterPendingBtn" onclick="setListFilter('pending')" class="px-3 py-1 rounded-lg text-xs font-bold text-emeraldDeep dark:text-gray-300">المتبقي</button>
             <button id="filterDoneBtn" onclick="setListFilter('done')" class="px-3 py-1 rounded-lg text-xs font-bold text-emeraldDeep dark:text-gray-300">المكتمل</button>
           </div>
-          <span id="listRangeLabel" class="text-xs font-bold text-gray-500 dark:text-gray-400">عرض ١ - ١٠</span>
+          <span id="listRangeLabel" class="text-xs font-bold text-gray-500 dark:text-gray-400"></span>
         </div>
 
         <div class="flex items-center justify-between">
-          <button onclick="changeListPage(-1)" class="px-3.5 py-1.5 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/30 text-xs font-bold text-emeraldMain dark:text-goldBright">السابق</button>
-          <span id="listPageIndicator" class="text-xs font-bold text-gray-500 dark:text-gray-400">صفحة ١</span>
-          <button onclick="changeListPage(1)" class="px-3.5 py-1.5 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/30 text-xs font-bold text-emeraldMain dark:text-goldBright">التالي</button>
+          <button onclick="changeListPage(-1)" class="px-3.5 py-1.5 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/30 text-xs font-bold text-emeraldMain dark:text-goldWarm">السابق</button>
+          <span id="listPageIndicator" class="text-xs font-bold text-gray-500 dark:text-gray-400"></span>
+          <button onclick="changeListPage(1)" class="px-3.5 py-1.5 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/30 text-xs font-bold text-emeraldMain dark:text-goldWarm">التالي</button>
         </div>
 
         <div id="scheduleListItems" class="space-y-2.5"></div>
@@ -405,7 +454,7 @@
     </section>
   </main>
 
-  <!-- ==================== MUSHAF STUDIO VIEW (MEMORIZATION & RECITATION) ==================== -->
+  <!-- ==================== UNIFIED MADINAH MUSHAF STUDIO (MEMORIZATION & RECITATION) ==================== -->
   <section id="studioView" class="hidden min-h-screen flex flex-col bg-ivoryBg dark:bg-darkBg">
 
     <!-- Studio Top Bar -->
@@ -416,7 +465,7 @@
         </button>
 
         <div class="text-center min-w-0">
-          <div id="studioModeTitle" class="text-xs sm:text-sm font-extrabold text-goldBright truncate">📖 حفظ الورد — مصحف المدينة</div>
+          <div id="studioModeTitle" class="text-xs sm:text-sm font-extrabold text-amber-200 truncate"></div>
           <div id="studioDateSub" class="text-[10px] text-emerald-100 truncate"></div>
         </div>
 
@@ -427,50 +476,49 @@
       </div>
     </div>
 
-    <!-- Madinah Mushaf Page Area -->
-    <div class="flex-1 max-w-2xl w-full mx-auto px-2.5 sm:px-4 py-3 pb-52">
-      <!-- Page Navigation -->
+    <!-- Madinah Mushaf Page Content -->
+    <div class="flex-1 max-w-2xl w-full mx-auto px-2.5 sm:px-4 py-3 pb-56">
       <div class="flex items-center justify-between mb-2.5">
-        <button onclick="navigateMushafPage(-1)" class="px-3 py-1.5 rounded-xl bg-white dark:bg-darkCard border border-goldWarm/40 text-xs font-bold text-emeraldMain dark:text-goldBright shadow-sm">‹ السابقة</button>
-        <div id="mushafPageBadge" class="text-xs font-extrabold text-emeraldMain dark:text-goldBright bg-parchment dark:bg-darkSurface px-3 py-1 rounded-full border border-goldWarm/40">مصحف المدينة • ص ٥٩٨</div>
-        <button onclick="navigateMushafPage(1)" class="px-3 py-1.5 rounded-xl bg-white dark:bg-darkCard border border-goldWarm/40 text-xs font-bold text-emeraldMain dark:text-goldBright shadow-sm">التالية ›</button>
+        <button onclick="navigateMushafPage(-1)" class="px-3 py-1.5 rounded-xl bg-white dark:bg-darkCard border border-goldWarm/40 text-xs font-bold text-emeraldMain dark:text-goldWarm shadow-sm">‹ السابقة</button>
+        <div id="mushafPageBadge" class="text-xs font-extrabold text-emeraldMain dark:text-goldWarm bg-parchment dark:bg-darkSurface px-3 py-1 rounded-full border border-goldWarm/40"></div>
+        <button onclick="navigateMushafPage(1)" class="px-3 py-1.5 rounded-xl bg-white dark:bg-darkCard border border-goldWarm/40 text-xs font-bold text-emeraldMain dark:text-goldWarm shadow-sm">التالية ›</button>
       </div>
 
       <!-- Ornate Madinah Mushaf Frame -->
       <div id="mushafFrame" class="mushaf-frame rounded-2xl p-3.5 sm:p-5">
-        <div class="flex items-center justify-between text-xs font-extrabold text-emeraldMain dark:text-goldBright pb-2 mb-3 border-b border-goldWarm/45">
-          <span id="mushafHeaderSurah">سورة ...</span>
+        <div class="flex items-center justify-between text-xs font-extrabold text-emeraldMain dark:text-goldWarm pb-2 mb-3 border-b border-goldWarm/45">
+          <span id="mushafHeaderSurah">...</span>
           <span class="text-[10px] text-gray-500 dark:text-gray-400 font-semibold">مصحف المدينة المنورة</span>
-          <span id="mushafHeaderJuz">الجزء ٣٠</span>
+          <span id="mushafHeaderJuz">...</span>
         </div>
 
         <div id="mushafLoading" class="py-20 text-center space-y-3">
           <div class="w-10 h-10 border-4 border-emeraldMain border-t-goldWarm rounded-full animate-spin mx-auto"></div>
-          <p class="text-sm font-bold text-emeraldMain dark:text-goldBright">جاري تحميل صفحة مصحف المدينة المنورة...</p>
+          <p class="text-sm font-bold text-emeraldMain dark:text-goldWarm">جاري تحميل صفحة مصحف المدينة المنورة...</p>
         </div>
 
         <div id="mushafContent" class="hidden mushaf-text-flow" style="font-size: 24px;"></div>
 
         <div class="mt-4 pt-2 border-t border-goldWarm/45 flex items-center justify-center">
-          <span id="mushafFooterPage" class="px-4 py-0.5 rounded-full bg-parchment dark:bg-darkSurface border border-goldWarm/50 text-xs font-extrabold text-emeraldMain dark:text-goldBright">٥٩٨</span>
+          <span id="mushafFooterPage" class="px-4 py-0.5 rounded-full bg-parchment dark:bg-darkSurface border border-goldWarm/50 text-xs font-extrabold text-emeraldMain dark:text-goldWarm"></span>
         </div>
       </div>
 
       <p id="studioHelperTip" class="text-center text-[11px] font-semibold text-gray-500 dark:text-gray-400 mt-2.5"></p>
     </div>
 
-    <!-- BOTTOM BAR: MEMORIZATION MODE -->
+    <!-- BOTTOM BAR: MEMORIZATION MODE (حفظ الورد) -->
     <div id="memoBottomBar" class="hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-darkCard/95 backdrop-blur border-t-2 border-goldWarm/65 shadow-2xl px-3 py-2.5">
       <div class="max-w-2xl mx-auto space-y-2">
         <div class="flex flex-wrap items-center gap-1.5">
-          <select id="reciterSelect" onchange="onReciterChange()" class="flex-1 min-w-[165px] text-xs font-bold bg-ivoryBg dark:bg-darkSurface text-emeraldDeep dark:text-white border border-goldWarm/40 rounded-xl px-2.5 py-2 outline-none">
+          <select id="reciterSelect" onchange="onReciterChange()" class="flex-1 min-w-[155px] text-xs font-bold bg-ivoryBg dark:bg-darkSurface text-emeraldDeep dark:text-white border border-goldWarm/40 rounded-xl px-2.5 py-2 outline-none">
             <option value="Husary_128kbps">الشيخ محمود خليل الحصري</option>
             <option value="Minshawy_Murattal_128kbps">الشيخ محمد صديق المنشاوي</option>
             <option value="Alafasy_128kbps">الشيخ مشاري راشد العفاسي</option>
             <option value="Abdul_Basit_Murattal_192kbps">الشيخ عبد الباسط عبد الصمد</option>
             <option value="MaherAlMuaiqly128kbps">الشيخ ماهر المعيقلي</option>
-            <option value="Saood_ash-Shuraym_128kbps">الشيخ سعود الشريم</option>
-            <option value="Yasser_Ad-Dussary_128kbps">الشيخ ياسر الدوسري</option>
+            <option value="Ghamadi_40kbps">الشيخ سعد الغامدي</option>
+            <option value="Abdurrahmaan_As-Sudais_192kbps">الشيخ عبد الرحمن السديس</option>
           </select>
 
           <select id="repeatAyahSelect" onchange="onRepeatChange()" class="text-xs font-bold bg-ivoryBg dark:bg-darkSurface text-emeraldDeep dark:text-white border border-goldWarm/40 rounded-xl px-2 py-2 outline-none">
@@ -486,155 +534,101 @@
             <option value="1" selected>1×</option>
             <option value="1.25">1.25×</option>
           </select>
+
+          <button id="repeatPageBtn" onclick="toggleRepeatPage()" title="تكرار الصفحة" class="px-2.5 py-2 rounded-xl text-xs font-bold bg-parchment dark:bg-darkSurface border border-goldWarm/40 text-emeraldDeep dark:text-gray-200">🔁</button>
         </div>
 
         <div class="flex items-center justify-between gap-2">
           <div class="flex items-center gap-1.5">
-            <button onclick="playPrevAyah()" class="w-9 h-9 rounded-xl bg-parchment dark:bg-darkSurface text-emeraldMain dark:text-goldBright font-bold border border-goldWarm/30">⏮</button>
+            <button onclick="playPrevAyah()" class="w-9 h-9 rounded-xl bg-parchment dark:bg-darkSurface text-emeraldMain dark:text-goldWarm font-bold border border-goldWarm/30">⏮</button>
             <button id="playPauseBtn" onclick="togglePlayPage()" class="w-11 h-9 rounded-xl bg-emeraldMain text-white font-bold shadow">▶</button>
-            <button onclick="playNextAyah()" class="w-9 h-9 rounded-xl bg-parchment dark:bg-darkSurface text-emeraldMain dark:text-goldBright font-bold border border-goldWarm/30">⏭</button>
+            <button onclick="playNextAyah()" class="w-9 h-9 rounded-xl bg-parchment dark:bg-darkSurface text-emeraldMain dark:text-goldWarm font-bold border border-goldWarm/30">⏭</button>
           </div>
 
-          <button onclick="switchToRecitationFromMemo()" class="flex-1 py-2.5 px-3 rounded-xl bg-gradient-to-l from-goldWarm to-goldBright text-emeraldDeep font-extrabold text-xs sm:text-sm shadow flex items-center justify-center gap-1.5 active:scale-[0.98] transition">
-            <span>أتممت الحفظ — انتقل لتسميع الورد 🎙️</span>
+          <button onclick="switchToRecitationFromMemo()" class="flex-1 py-2.5 px-3 rounded-xl bg-gradient-to-l from-goldDeep to-goldWarm text-emeraldDeep font-extrabold text-xs sm:text-sm shadow flex items-center justify-center gap-1.5 active:scale-[0.98] transition">
+            <span>🎙️ أتممت الحفظ — انتقل إلى تسميع الورد الآن</span>
           </button>
         </div>
       </div>
     </div>
 
-    <!-- BOTTOM BAR: RECITATION MODE -->
+    <!-- BOTTOM BAR: RECITATION MODE (تسميع الورد) -->
     <div id="reciteBottomBar" class="hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-darkCard/95 backdrop-blur border-t-2 border-goldWarm/65 shadow-2xl px-3 py-2.5">
       <div class="max-w-2xl mx-auto space-y-2">
         <div class="flex items-center justify-between gap-2 bg-ivoryBg dark:bg-darkSurface px-3 py-1.5 rounded-xl border border-goldWarm/30">
           <div id="liveTranscript" class="text-xs font-semibold text-gray-600 dark:text-gray-300 truncate flex-1">اضغط الميكروفون وابدأ التلاوة، أو اضغط على الكلمات المخفية لكشفها...</div>
-          <span id="liveAccuracyBadge" class="text-[11px] font-extrabold text-emeraldMain dark:text-goldBright shrink-0">الدقة: ١٠٠%</span>
+          <span id="liveAccuracyBadge" class="text-[11px] font-extrabold text-emeraldMain dark:text-goldWarm shrink-0">الدقة: ١٠٠%</span>
         </div>
 
-        <div class="flex items-center justify-between gap-2">
-          <button onclick="flagCurrentAyahMistake()" class="px-2.5 py-2.5 rounded-xl bg-rose-50 dark:bg-rose-900/30 text-rose-700 dark:text-rose-200 border border-rose-300/60 text-xs font-extrabold">
-            🎯 تسجيل خطأ
-          </button>
+        <!-- Helper Actions Row -->
+        <div class="grid grid-cols-3 gap-1.5">
+          <button onclick="hintThreeWords()" class="py-1.5 px-2 rounded-xl bg-amber-50 dark:bg-amber-900/30 text-amber-800 dark:text-amber-200 border border-goldWarm/40 text-[11px] font-extrabold">💡 تلميح (٣ كلمات)</button>
+          <button id="tempRevealBtn" onclick="toggleTempReveal()" class="py-1.5 px-2 rounded-xl bg-parchment dark:bg-darkSurface text-emeraldMain dark:text-goldWarm border border-goldWarm/40 text-[11px] font-extrabold">👁️ إظهار مؤقت</button>
+          <button onclick="flagCurrentAyahMistake()" class="py-1.5 px-2 rounded-xl bg-rose-50 dark:bg-rose-900/30 text-rose-700 dark:text-rose-200 border border-rose-300/60 text-[11px] font-extrabold">🎯 تسجيل خطأ</button>
+        </div>
 
-          <button id="micToggleBtn" onclick="toggleMic()" class="w-14 h-14 -mt-5 rounded-full bg-emeraldMain text-white text-2xl shadow-xl border-4 border-ivoryBg dark:border-darkCard flex items-center justify-center transition active:scale-95 shrink-0">
+        <div class="flex items-center justify-between gap-2 pt-1">
+          <button onclick="switchToMemoFromRecitation()" class="px-3 py-2.5 rounded-xl bg-parchment dark:bg-darkSurface border border-goldWarm/40 text-emeraldMain dark:text-goldWarm text-xs font-extrabold">📖 عودة للحفظ</button>
+
+          <button id="micToggleBtn" onclick="toggleMic()" class="w-14 h-14 -mt-4 rounded-full bg-emeraldMain text-white text-2xl shadow-xl border-4 border-ivoryBg dark:border-darkCard flex items-center justify-center transition active:scale-95 shrink-0">
             🎙️
           </button>
 
           <button onclick="completeWirdFromRecitation()" class="px-3 py-2.5 rounded-xl bg-gradient-to-l from-emeraldMain to-emeraldLight text-white text-xs font-extrabold shadow">
-            ✅ إتمام الورد وتسجيل الإنجاز
+            ✅ إتمام الورد
           </button>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== NEW MODAL: BIG MOTIVATIONAL WELCOME LETTER ==================== -->
-  <div id="welcomeLetterModal" class="fixed inset-0 z-[90] hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-3">
-    <div class="parchment-letter rounded-3xl max-w-lg w-full p-5 sm:p-7 max-h-[92vh] overflow-y-auto relative">
-      <!-- Decorative Emblem -->
-      <div class="text-center mb-4">
-        <div class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-emeraldMain text-goldBright text-2xl shadow-lg border-2 border-goldWarm mb-2">📜</div>
-        <div class="text-[11px] font-extrabold tracking-widest text-goldWarm uppercase">بسم الله الرحمن الرحيم</div>
-        <h2 id="welcomeTitle" class="text-xl sm:text-2xl font-black text-emeraldMain dark:text-goldBright mt-1 leading-snug"></h2>
+  <!-- ==================== MODAL: PLANS & LEARNERS MANAGER (الخطط والحفاظ) ==================== -->
+  <div id="plansManagerModal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-3">
+    <div class="bg-white dark:bg-darkCard rounded-3xl max-w-md w-full p-5 shadow-2xl border-2 border-goldWarm/60 max-h-[90vh] flex flex-col space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-black text-emeraldMain dark:text-goldWarm flex items-center gap-2"><span>👥</span><span>الخطط والحفاظ</span></h3>
+        <button onclick="closeModal('plansManagerModal')" class="w-8 h-8 rounded-full bg-parchment dark:bg-darkSurface text-gray-600 dark:text-gray-300 font-bold">✕</button>
       </div>
 
-      <!-- Rich Motivational Paragraphs -->
-      <div id="welcomeBody" class="space-y-3 text-sm sm:text-[15px] leading-8 text-gray-800 dark:text-gray-100 font-semibold text-justify"></div>
-
-      <!-- Plan Highlights Box -->
-      <div class="my-4 p-3.5 rounded-2xl bg-emeraldMain/10 dark:bg-emeraldMain/30 border border-goldWarm/60 grid grid-cols-3 gap-2 text-center">
-        <div>
-          <div class="text-[10px] font-bold text-gray-600 dark:text-gray-300">تاريخ البداية</div>
-          <div id="welStartDate" class="text-xs font-extrabold text-emeraldMain dark:text-goldBright mt-0.5"></div>
-        </div>
-        <div>
-          <div class="text-[10px] font-bold text-gray-600 dark:text-gray-300">الختم المتوقع</div>
-          <div id="welEndDate" class="text-xs font-extrabold text-emeraldMain dark:text-goldBright mt-0.5"></div>
-        </div>
-        <div>
-          <div class="text-[10px] font-bold text-gray-600 dark:text-gray-300">إجمالي الصفحات</div>
-          <div id="welPagesCount" class="text-xs font-extrabold text-emeraldMain dark:text-goldBright mt-0.5"></div>
-        </div>
-      </div>
-
-      <!-- Closing Dua -->
-      <div id="welcomeDua" class="p-3 rounded-2xl bg-white/70 dark:bg-darkSurface/80 border border-goldWarm/40 text-center text-xs sm:text-sm font-bold text-emeraldDeep dark:text-amber-200 leading-relaxed mb-4"></div>
-
-      <button onclick="closeWelcomeLetter()" class="w-full py-3.5 rounded-2xl bg-gradient-to-l from-emeraldMain to-emeraldDeep hover:brightness-110 text-goldBright font-black text-base shadow-lg border border-goldWarm/60 transition active:scale-[0.98]">
-        بسم الله.. أبدأ رحلتي الآن ✨
+      <button onclick="closeModal('plansManagerModal'); openPlanFormModal('create')" class="w-full py-3 rounded-2xl bg-gradient-to-l from-emeraldMain to-emeraldLight text-white font-extrabold text-xs sm:text-sm shadow flex items-center justify-center gap-1.5">
+        <span>➕ إضافة خطة جديدة (بنفس الاسم أو باسم جديد)</span>
       </button>
-    </div>
-  </div>
 
-  <!-- ==================== NEW MODAL: PERSONALIZED WIRD COMPLETION ENCOURAGEMENT ==================== -->
-  <div id="encouragementModal" class="fixed inset-0 z-[95] hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-3">
-    <div class="rounded-3xl max-w-md w-full p-6 text-center text-white shadow-2xl border-2 border-goldBright relative overflow-hidden" style="background: linear-gradient(160deg, #0b5338 0%, #083d29 100%);">
-      <!-- Animated Sparkles -->
-      <span class="sparkle-particle text-goldBright text-xl" style="bottom: 15%; left: 15%; animation-delay: 0s;">✦</span>
-      <span class="sparkle-particle text-amber-300 text-lg" style="bottom: 20%; right: 18%; animation-delay: 0.6s;">✨</span>
-      <span class="sparkle-particle text-goldBright text-2xl" style="bottom: 10%; left: 50%; animation-delay: 1.2s;">★</span>
-      <span class="sparkle-particle text-emerald-200 text-lg" style="bottom: 25%; right: 35%; animation-delay: 1.7s;">✦</span>
+      <!-- List of Saved Plans -->
+      <div id="plansListContainer" class="flex-1 overflow-y-auto space-y-2.5 pr-0.5"></div>
 
-      <div class="relative z-10 space-y-4">
-        <div class="w-16 h-16 rounded-full bg-goldWarm/20 border-2 border-goldBright text-3xl flex items-center justify-center mx-auto shadow-lg">🌟</div>
-
-        <div>
-          <span class="inline-block px-3 py-0.5 rounded-full bg-goldWarm/25 border border-goldBright/50 text-[11px] font-extrabold text-goldBright mb-1.5">تم إتمام الورد بنجاح</span>
-          <h3 id="encTitle" class="text-xl font-black text-white"></h3>
-        </div>
-
-        <!-- Personalized Heartfelt Message -->
-        <p id="encMessage" class="text-sm leading-8 text-emerald-50 font-semibold bg-white/10 p-4 rounded-2xl border border-goldWarm/40"></p>
-
-        <!-- Stats Summary -->
-        <div class="grid grid-cols-3 gap-2">
-          <div class="bg-black/20 rounded-2xl p-2.5 border border-goldWarm/30">
-            <div id="encPage" class="text-sm font-black text-goldBright">ص ٥٩٨</div>
-            <div class="text-[10px] text-emerald-100">الصفحة</div>
-          </div>
-          <div class="bg-black/20 rounded-2xl p-2.5 border border-goldWarm/30">
-            <div id="encAcc" class="text-sm font-black text-goldBright">٩٨%</div>
-            <div class="text-[10px] text-emerald-100">الدقة</div>
-          </div>
-          <div class="bg-black/20 rounded-2xl p-2.5 border border-goldWarm/30">
-            <div id="encStreak" class="text-sm font-black text-amber-300">🔥 ١</div>
-            <div class="text-[10px] text-emerald-100">سلسلة الأيام</div>
-          </div>
-        </div>
-
-        <div id="encDate" class="text-[11px] font-bold text-emerald-200"></div>
-
-        <!-- Uplifting Dua -->
-        <p id="encDua" class="text-xs font-bold text-goldBright italic"></p>
-
-        <button onclick="closeEncouragementModal()" class="w-full py-3 rounded-2xl bg-gradient-to-l from-goldWarm to-goldBright text-emeraldDeep font-black text-sm shadow-lg transition active:scale-[0.98]">
-          متابعة رحلة الحفظ 🌿
-        </button>
+      <!-- Backup Export / Import -->
+      <div class="pt-2 border-t border-goldWarm/25 grid grid-cols-2 gap-2">
+        <button onclick="exportBackupJSON()" class="py-2 px-3 rounded-xl bg-parchment dark:bg-darkSurface border border-goldWarm/40 text-xs font-bold text-emeraldMain dark:text-goldWarm">📤 تصدير نسخة (JSON)</button>
+        <label class="py-2 px-3 rounded-xl bg-parchment dark:bg-darkSurface border border-goldWarm/40 text-xs font-bold text-emeraldMain dark:text-goldWarm text-center cursor-pointer">
+          📥 استيراد نسخة
+          <input type="file" accept="application/json" onchange="importBackupJSON(event)" class="hidden" />
+        </label>
       </div>
     </div>
   </div>
 
-  <!-- ==================== MODAL: PLAN CREATION & PROFILE SETUP ==================== -->
-  <div id="profileModal" class="fixed inset-0 z-50 hidden bg-black/65 backdrop-blur-sm flex items-center justify-center p-3">
-    <div class="bg-white dark:bg-darkCard rounded-3xl max-w-md w-full p-5 shadow-2xl border-2 border-goldWarm/55 max-h-[90vh] overflow-y-auto">
+  <!-- ==================== MODAL: CREATE / EDIT PLAN FORM ==================== -->
+  <div id="planFormModal" class="fixed inset-0 z-[60] hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-3">
+    <div class="bg-white dark:bg-darkCard rounded-3xl max-w-md w-full p-5 shadow-2xl border-2 border-goldWarm/60 max-h-[92vh] overflow-y-auto">
       <div class="flex items-center justify-between mb-4">
-        <h3 class="text-lg font-extrabold text-emeraldMain dark:text-goldBright">👤 إنشاء / تعديل الخطة</h3>
-        <button onclick="closeModal('profileModal')" class="w-8 h-8 rounded-full bg-parchment dark:bg-darkSurface text-gray-600 dark:text-gray-300 font-bold">✕</button>
+        <h3 id="planFormTitle" class="text-lg font-black text-emeraldMain dark:text-goldWarm">✨ إنشاء خطة جديدة</h3>
+        <button onclick="closeModal('planFormModal')" class="w-8 h-8 rounded-full bg-parchment dark:bg-darkSurface text-gray-600 dark:text-gray-300 font-bold">✕</button>
       </div>
 
       <div class="space-y-3">
-        <!-- Name & Age -->
         <div class="grid grid-cols-3 gap-2">
           <div class="col-span-2">
-            <label class="block text-xs font-bold mb-1">اسم الحافظ / الحافظة</label>
-            <input id="inpName" type="text" placeholder="اكتب الاسم هنا" class="w-full px-3 py-2 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-sm font-bold outline-none" />
+            <label class="block text-xs font-bold mb-1">اسم الحافظ / الحافظة *</label>
+            <input id="inpLearnerName" type="text" placeholder="مثال: أحمد، سارة، مكة..." class="w-full px-3 py-2 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-sm font-bold outline-none" />
           </div>
           <div>
             <label class="block text-xs font-bold mb-1">العمر</label>
-            <input id="inpAge" type="number" min="5" max="100" class="w-full px-3 py-2 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-sm font-bold outline-none" />
+            <input id="inpAge" type="number" min="4" max="100" placeholder="٢٥" class="w-full px-3 py-2 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-sm font-bold outline-none" />
           </div>
         </div>
 
-        <!-- Gender Toggle (حافظ / حافظة) -->
+        <!-- Gender Toggle -->
         <div>
           <label class="block text-xs font-bold mb-1">الصفة (لتخصيص الترحيب والتشجيع)</label>
           <div class="grid grid-cols-2 gap-2">
@@ -643,85 +637,226 @@
           </div>
         </div>
 
-        <!-- Plan Scope -->
         <div>
-          <label class="block text-xs font-bold mb-1">نطاق الخطة</label>
-          <select id="inpPlan" onchange="onPlanScopeChange()" class="w-full px-3 py-2.5 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-xs font-bold outline-none">
+          <label class="block text-xs font-bold mb-1">اسم الخطة (اختياري)</label>
+          <input id="inpPlanTitle" type="text" placeholder="يُنشأ تلقائياً من النطاق إذا تُرك فارغاً" class="w-full px-3 py-2 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-xs font-bold outline-none" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold mb-1">نطاق الحفظ</label>
+          <select id="inpScopeType" onchange="onScopeTypeChange()" class="w-full px-3 py-2.5 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-xs font-bold outline-none">
             <option value="last5">آخر ٥ أجزاء (ص ٥٠٥ - ٦٠٤)</option>
+            <option value="last3">آخر ٣ أجزاء (ص ٥٤٢ - ٦٠٤)</option>
             <option value="juz30">جزء عمّ (ص ٥٨٢ - ٦٠٤)</option>
-            <option value="full">القرآن كاملاً (ص ١ - ٦٠٤)</option>
+            <option value="juz29">جزء تبارك (ص ٥٦٢ - ٥٨١)</option>
+            <option value="baqarah">سورة البقرة (ص ٢ - ٤٩)</option>
+            <option value="full">المصحف كاملاً (ص ١ - ٦٠٤)</option>
             <option value="custom">نطاق صفحات مخصص</option>
           </select>
         </div>
 
-        <!-- Custom Range -->
-        <div id="customPlanFields" class="hidden grid grid-cols-2 gap-2 p-3 rounded-2xl bg-parchment/70 dark:bg-darkSurface border border-goldWarm/30">
+        <div id="customRangeFields" class="hidden grid grid-cols-2 gap-2 p-3 rounded-2xl bg-parchment/70 dark:bg-darkSurface border border-goldWarm/30">
           <div>
             <label class="block text-[11px] font-bold mb-1">من صفحة</label>
-            <input id="inpStartPage" type="number" min="1" max="604" value="582" onchange="updateEstimatedEndDate()" class="w-full px-2 py-1.5 rounded-lg bg-white dark:bg-darkCard border border-goldWarm/40 text-xs font-bold" />
+            <input id="inpFromPage" type="number" min="1" max="604" value="582" onchange="updateEstimatedEndDate()" class="w-full px-2 py-1.5 rounded-lg bg-white dark:bg-darkCard border border-goldWarm/40 text-xs font-bold" />
           </div>
           <div>
             <label class="block text-[11px] font-bold mb-1">إلى صفحة</label>
-            <input id="inpEndPage" type="number" min="1" max="604" value="604" onchange="updateEstimatedEndDate()" class="w-full px-2 py-1.5 rounded-lg bg-white dark:bg-darkCard border border-goldWarm/40 text-xs font-bold" />
+            <input id="inpToPage" type="number" min="1" max="604" value="604" onchange="updateEstimatedEndDate()" class="w-full px-2 py-1.5 rounded-lg bg-white dark:bg-darkCard border border-goldWarm/40 text-xs font-bold" />
           </div>
         </div>
 
-        <!-- Daily Pace & Wird Time -->
         <div class="grid grid-cols-2 gap-2">
           <div>
-            <label class="block text-xs font-bold mb-1">المقدار اليومي</label>
-            <select id="inpPace" onchange="updateEstimatedEndDate()" class="w-full px-3 py-2 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-xs font-bold outline-none">
-              <option value="0.5">نصف صفحة يومياً</option>
-              <option value="1" selected>صفحة يومياً</option>
-              <option value="2">صفحتان يومياً</option>
+            <label class="block text-xs font-bold mb-1">اتجاه الحفظ</label>
+            <select id="inpDirection" class="w-full px-2.5 py-2 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-xs font-bold outline-none">
+              <option value="desc">من الناس للفاتحة</option>
+              <option value="asc">من الفاتحة للناس</option>
             </select>
           </div>
           <div>
-            <label class="block text-xs font-bold mb-1">وقت الورد المفضل</label>
-            <select id="inpWirdTime" class="w-full px-3 py-2 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-xs font-bold outline-none">
-              <option value="فجراً">فجراً 🌅</option>
-              <option value="صباحاً">صباحاً ☀️</option>
-              <option value="عصراً">عصراً 🌤️</option>
-              <option value="مساءً">مساءً 🌙</option>
+            <label class="block text-xs font-bold mb-1">الورد اليومي</label>
+            <select id="inpPagesPerDay" onchange="updateEstimatedEndDate()" class="w-full px-2.5 py-2 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-xs font-bold outline-none">
+              <option value="0.5">نصف صفحة</option>
+              <option value="1" selected>صفحة واحدة</option>
+              <option value="1.5">صفحة ونصف</option>
+              <option value="2">صفحتان</option>
+              <option value="3">٣ صفحات</option>
+              <option value="5">٥ صفحات</option>
             </select>
           </div>
         </div>
 
-        <!-- Start Date -->
-        <div>
-          <label class="block text-xs font-bold mb-1">تاريخ بداية الخطة (بالميلادي)</label>
-          <input id="inpStartDate" type="date" onchange="updateEstimatedEndDate()" class="w-full px-3 py-2 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-xs font-bold outline-none" />
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="block text-xs font-bold mb-1">تاريخ البداية</label>
+            <input id="inpStartDate" type="date" onchange="updateEstimatedEndDate()" class="w-full px-2.5 py-2 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-xs font-bold outline-none" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold mb-1">وقت الورد</label>
+            <select id="inpWirdTime" class="w-full px-2.5 py-2 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-xs font-bold outline-none">
+              <option value="بعد الفجر">بعد الفجر 🌅</option>
+              <option value="صباحاً">صباحاً ☀️</option>
+              <option value="ظهراً">ظهراً 🌤️</option>
+              <option value="عصراً">عصراً 🌇</option>
+              <option value="مساءً" selected>مساءً 🌙</option>
+              <option value="قبل النوم">قبل النوم ✨</option>
+            </select>
+          </div>
         </div>
 
-        <!-- Expected Completion Date -->
-        <div class="p-3 rounded-2xl bg-emeraldMain/10 dark:bg-emeraldMain/30 border border-emeraldMain/25 text-xs font-bold text-emeraldMain dark:text-goldBright flex items-center justify-between">
+        <div class="p-3 rounded-2xl bg-emeraldMain/10 dark:bg-emeraldMain/30 border border-emeraldMain/25 text-xs font-bold text-emeraldMain dark:text-goldWarm flex items-center justify-between">
           <span>تاريخ الختم المتوقع:</span>
           <span id="estimatedEndDateText">...</span>
         </div>
 
-        <button onclick="saveProfileSettings()" class="w-full py-3 rounded-2xl bg-emeraldMain hover:bg-emeraldDeep text-white font-extrabold text-sm shadow-md transition">
-          ✓ حفظ الخطة وفتح الكلمة الترحيبية
+        <button onclick="submitPlanForm()" class="w-full py-3 rounded-2xl bg-emeraldMain hover:bg-emeraldDeep text-white font-extrabold text-sm shadow-md transition">
+          ✓ حفظ الخطة والبدء
         </button>
       </div>
     </div>
   </div>
 
-  <!-- ==================== MODAL: FREE STUDY (تسميع حر) ==================== -->
+  <!-- ==================== MODAL: IN-APP DELETE CONFIRMATION (NO confirm()) ==================== -->
+  <div id="confirmDeleteModal" class="fixed inset-0 z-[100] hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-darkCard rounded-3xl max-w-sm w-full p-5 shadow-2xl border-2 border-rose-400/70 text-center space-y-4">
+      <div class="text-3xl">⚠️</div>
+      <h3 class="text-base font-black text-rose-700 dark:text-rose-300">حذف الخطة؟</h3>
+      <p id="confirmDeleteText" class="text-xs font-semibold text-gray-600 dark:text-gray-300 leading-relaxed"></p>
+      <div class="grid grid-cols-2 gap-2">
+        <button onclick="closeModal('confirmDeleteModal')" class="py-2.5 rounded-xl bg-parchment dark:bg-darkSurface text-xs font-bold text-gray-700 dark:text-gray-200">إلغاء</button>
+        <button onclick="executeDeletePlan()" class="py-2.5 rounded-xl bg-rose-600 text-white text-xs font-extrabold">نعم، احذف الخطة</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: BIG PERSONALIZED WELCOME LETTER ==================== -->
+  <div id="welcomeLetterModal" class="fixed inset-0 z-[90] hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-3">
+    <div class="parchment-letter rounded-3xl max-w-lg w-full p-5 sm:p-7 max-h-[92vh] overflow-y-auto relative">
+      <div class="text-center mb-4">
+        <div class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-emeraldMain text-goldWarm text-2xl shadow-lg border-2 border-goldWarm mb-2">📜</div>
+        <div class="text-[11px] font-extrabold tracking-widest text-goldDeep dark:text-goldWarm">بسم الله الرحمن الرحيم</div>
+        <h2 id="welcomeTitle" class="text-xl sm:text-2xl font-black text-emeraldMain dark:text-goldWarm mt-1 leading-snug"></h2>
+      </div>
+
+      <div id="welcomeBody" class="space-y-3 text-sm sm:text-[15px] leading-8 text-gray-800 dark:text-gray-100 font-semibold text-justify"></div>
+
+      <div class="my-4 p-3.5 rounded-2xl bg-emeraldMain/10 dark:bg-emeraldMain/30 border border-goldWarm/60 grid grid-cols-2 sm:grid-cols-4 gap-2 text-center">
+        <div>
+          <div class="text-[10px] font-bold text-gray-600 dark:text-gray-300">تاريخ البداية</div>
+          <div id="welStartDate" class="text-xs font-extrabold text-emeraldMain dark:text-goldWarm mt-0.5"></div>
+        </div>
+        <div>
+          <div class="text-[10px] font-bold text-gray-600 dark:text-gray-300">الختم المتوقع</div>
+          <div id="welEndDate" class="text-xs font-extrabold text-emeraldMain dark:text-goldWarm mt-0.5"></div>
+        </div>
+        <div>
+          <div class="text-[10px] font-bold text-gray-600 dark:text-gray-300">عدد الصفحات</div>
+          <div id="welPagesCount" class="text-xs font-extrabold text-emeraldMain dark:text-goldWarm mt-0.5"></div>
+        </div>
+        <div>
+          <div class="text-[10px] font-bold text-gray-600 dark:text-gray-300">الورد اليومي</div>
+          <div id="welDailyPace" class="text-xs font-extrabold text-emeraldMain dark:text-goldWarm mt-0.5"></div>
+        </div>
+      </div>
+
+      <div id="welcomeDua" class="p-3 rounded-2xl bg-white/75 dark:bg-darkSurface/80 border border-goldWarm/40 text-center text-xs sm:text-sm font-bold text-emeraldDeep dark:text-amber-200 leading-relaxed mb-4"></div>
+
+      <button onclick="closeWelcomeLetter()" class="w-full py-3.5 rounded-2xl bg-gradient-to-l from-emeraldMain to-emeraldDeep hover:brightness-110 text-amber-200 font-black text-base shadow-lg border border-goldWarm/60 transition active:scale-[0.98]">
+        بسم الله نبدأ ✨
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: PERSONALIZED WIRD COMPLETION ENCOURAGEMENT ==================== -->
+  <div id="encouragementModal" class="fixed inset-0 z-[95] hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-3">
+    <div class="rounded-3xl max-w-md w-full p-6 text-center text-white shadow-2xl border-2 border-goldWarm relative overflow-hidden" style="background: linear-gradient(160deg, #0f4c3a 0%, #0a3629 100%);">
+      <span class="sparkle-particle text-goldWarm text-xl" style="bottom: 15%; left: 15%; animation-delay: 0s;">✦</span>
+      <span class="sparkle-particle text-amber-300 text-lg" style="bottom: 20%; right: 18%; animation-delay: 0.6s;">✨</span>
+      <span class="sparkle-particle text-goldWarm text-2xl" style="bottom: 10%; left: 50%; animation-delay: 1.2s;">★</span>
+
+      <div class="relative z-10 space-y-4">
+        <div class="w-16 h-16 rounded-full bg-goldWarm/20 border-2 border-goldWarm text-3xl flex items-center justify-center mx-auto shadow-lg">🌟</div>
+        <div>
+          <span class="inline-block px-3 py-0.5 rounded-full bg-goldWarm/25 border border-goldWarm/60 text-[11px] font-extrabold text-amber-200 mb-1.5">تم إتمام الورد بنجاح</span>
+          <h3 id="encTitle" class="text-xl font-black text-white"></h3>
+        </div>
+
+        <p id="encMessage" class="text-sm leading-8 text-emerald-50 font-semibold bg-white/10 p-4 rounded-2xl border border-goldWarm/40"></p>
+
+        <div class="grid grid-cols-3 gap-2">
+          <div class="bg-black/20 rounded-2xl p-2.5 border border-goldWarm/30">
+            <div id="encPage" class="text-sm font-black text-amber-200"></div>
+            <div class="text-[10px] text-emerald-100">الورد</div>
+          </div>
+          <div class="bg-black/20 rounded-2xl p-2.5 border border-goldWarm/30">
+            <div id="encAcc" class="text-sm font-black text-amber-200"></div>
+            <div class="text-[10px] text-emerald-100">الدقة</div>
+          </div>
+          <div class="bg-black/20 rounded-2xl p-2.5 border border-goldWarm/30">
+            <div id="encStreak" class="text-sm font-black text-amber-300"></div>
+            <div class="text-[10px] text-emerald-100">سلسلة الأيام</div>
+          </div>
+        </div>
+
+        <p id="encDua" class="text-xs font-bold text-amber-200 italic"></p>
+
+        <div class="grid grid-cols-2 gap-2">
+          <button onclick="closeEncouragementModal(); openAchievementModal()" class="py-3 rounded-2xl bg-white/15 border border-goldWarm/60 text-white font-extrabold text-xs">🏆 كارت الإنجاز</button>
+          <button onclick="closeEncouragementModal()" class="py-3 rounded-2xl bg-gradient-to-l from-goldDeep to-goldWarm text-emeraldDeep font-black text-xs shadow-lg">متابعة رحلة الحفظ 🌿</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: ACHIEVEMENT CARD (كارت الإنجاز) ==================== -->
+  <div id="achievementModal" class="fixed inset-0 z-[85] hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-3">
+    <div class="bg-white dark:bg-darkCard rounded-3xl max-w-md w-full p-5 shadow-2xl border-2 border-goldWarm/60 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-black text-emeraldMain dark:text-goldWarm">🏆 كارت الإنجاز</h3>
+        <button onclick="closeModal('achievementModal')" class="w-8 h-8 rounded-full bg-parchment dark:bg-darkSurface text-gray-600 dark:text-gray-300 font-bold">✕</button>
+      </div>
+
+      <div id="achievementPreview" class="rounded-2xl p-5 text-center text-white border-2 border-goldWarm space-y-3" style="background: linear-gradient(135deg, #0f4c3a 0%, #0a3629 100%);">
+        <div class="text-xs font-extrabold text-amber-200">مُتْقِن — مصحف التسميع</div>
+        <div id="achName" class="text-xl font-black"></div>
+        <div id="achScope" class="text-xs text-emerald-100"></div>
+        <div class="grid grid-cols-3 gap-2 pt-2">
+          <div class="bg-white/10 rounded-xl p-2 border border-goldWarm/40">
+            <div id="achPages" class="text-base font-black text-amber-200"></div>
+            <div class="text-[10px]">صفحة محفوظة</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-2 border border-goldWarm/40">
+            <div id="achStreak" class="text-base font-black text-amber-200"></div>
+            <div class="text-[10px]">سلسلة الأيام</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-2 border border-goldWarm/40">
+            <div id="achAcc" class="text-base font-black text-amber-200"></div>
+            <div class="text-[10px]">متوسط الدقة</div>
+          </div>
+        </div>
+        <div id="achEndDate" class="text-[11px] font-bold text-emerald-200 pt-1"></div>
+      </div>
+
+      <button onclick="downloadAchievementPNG()" class="w-full py-3 rounded-2xl bg-emeraldMain text-white font-extrabold text-sm shadow">📥 تحميل كارت الإنجاز كصورة (PNG)</button>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: FREE STUDY (حفظ وتسميع حر) ==================== -->
   <div id="freeStudyModal" class="fixed inset-0 z-50 hidden bg-black/65 backdrop-blur-sm flex items-center justify-center p-3">
     <div class="bg-white dark:bg-darkCard rounded-3xl max-w-md w-full p-5 shadow-2xl border-2 border-goldWarm/55 space-y-4">
       <div class="flex items-center justify-between">
-        <h3 class="text-lg font-extrabold text-emeraldMain dark:text-goldBright">✨ تسميع وحفظ حر</h3>
+        <h3 class="text-lg font-extrabold text-emeraldMain dark:text-goldWarm">✨ حفظ وتسميع حر</h3>
         <button onclick="closeModal('freeStudyModal')" class="w-8 h-8 rounded-full bg-parchment dark:bg-darkSurface text-gray-600 dark:text-gray-300 font-bold">✕</button>
       </div>
 
-      <div class="grid grid-cols-3 gap-1.5 bg-parchment dark:bg-darkSurface p-1 rounded-xl">
+      <div class="grid grid-cols-2 gap-1.5 bg-parchment dark:bg-darkSurface p-1 rounded-xl">
         <button id="freeTabSurah" onclick="setFreeTab('surah')" class="py-1.5 rounded-lg text-xs font-bold bg-emeraldMain text-white">بالسورة</button>
         <button id="freeTabPage" onclick="setFreeTab('page')" class="py-1.5 rounded-lg text-xs font-bold text-emeraldDeep dark:text-gray-300">بالصفحة</button>
-        <button id="freeTabJuz" onclick="setFreeTab('juz')" class="py-1.5 rounded-lg text-xs font-bold text-emeraldDeep dark:text-gray-300">بالجزء</button>
       </div>
 
       <div id="freeSurahBox">
-        <label class="block text-xs font-bold mb-1">اختر السورة</label>
+        <label class="block text-xs font-bold mb-1">اختر السورة (١ - ١١٤)</label>
         <select id="freeSurahSelect" class="w-full px-3 py-2.5 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-sm font-bold outline-none"></select>
       </div>
 
@@ -730,13 +865,8 @@
         <input id="freePageInput" type="number" min="1" max="604" value="604" class="w-full px-3 py-2.5 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-sm font-bold outline-none" />
       </div>
 
-      <div id="freeJuzBox" class="hidden">
-        <label class="block text-xs font-bold mb-1">اختر الجزء (١ إلى ٣٠)</label>
-        <select id="freeJuzSelect" class="w-full px-3 py-2.5 rounded-xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/40 text-sm font-bold outline-none"></select>
-      </div>
-
       <div class="grid grid-cols-2 gap-2.5">
-        <button onclick="launchFreeStudy('memorize')" class="py-3 rounded-2xl bg-parchment dark:bg-darkSurface border-2 border-emeraldMain dark:border-goldWarm text-emeraldMain dark:text-goldBright font-extrabold text-sm">📖 حفظ</button>
+        <button onclick="launchFreeStudy('memorize')" class="py-3 rounded-2xl bg-parchment dark:bg-darkSurface border-2 border-emeraldMain dark:border-goldWarm text-emeraldMain dark:text-goldWarm font-extrabold text-sm">📖 حفظ</button>
         <button onclick="launchFreeStudy('recite')" class="py-3 rounded-2xl bg-emeraldMain text-white font-extrabold text-sm shadow">🎙️ تسميع</button>
       </div>
     </div>
@@ -746,7 +876,7 @@
   <div id="mistakesModal" class="fixed inset-0 z-50 hidden bg-black/65 backdrop-blur-sm flex items-center justify-center p-3">
     <div class="bg-white dark:bg-darkCard rounded-3xl max-w-md w-full p-5 shadow-2xl border-2 border-goldWarm/55 max-h-[85vh] flex flex-col">
       <div class="flex items-center justify-between mb-3">
-        <h3 class="text-lg font-extrabold text-emeraldMain dark:text-goldBright">🎯 مراجعة الأخطاء</h3>
+        <h3 class="text-lg font-extrabold text-emeraldMain dark:text-goldWarm">🎯 مراجعة الأخطاء</h3>
         <button onclick="closeModal('mistakesModal')" class="w-8 h-8 rounded-full bg-parchment dark:bg-darkSurface text-gray-600 dark:text-gray-300 font-bold">✕</button>
       </div>
       <div id="mistakesListContainer" class="flex-1 overflow-y-auto space-y-2.5"></div>
@@ -759,7 +889,7 @@
 
   <script>
     /* =========================================================================
-       CONSTANTS & ENCOURAGEMENT LIBRARY (12+ PERSONALIZED MESSAGES)
+       1. CONSTANTS, SURAHS, JUZ & 12 PERSONALIZED ENCOURAGEMENT MESSAGES
        ========================================================================= */
     const SURAHS = [
       {n:1,name:"الفاتحة",p:1},{n:2,name:"البقرة",p:2},{n:3,name:"آل عمران",p:50},{n:4,name:"النساء",p:77},{n:5,name:"المائدة",p:106},
@@ -790,7 +920,15 @@
     const AR_MONTHS = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
     const AR_WEEKDAYS = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
 
-    // 12+ Heartfelt Rotating Encouragement Messages (Gender-aware: male / female)
+    const SCOPE_PRESETS = {
+      full:    { from: 1,   to: 604, label: 'المصحف كاملاً (ص ١ - ٦٠٤)' },
+      last5:   { from: 505, to: 604, label: 'آخر ٥ أجزاء (ص ٥٠٥ - ٦٠٤)' },
+      last3:   { from: 542, to: 604, label: 'آخر ٣ أجزاء (ص ٥٤٢ - ٦٠٤)' },
+      juz30:   { from: 582, to: 604, label: 'جزء عمّ (ص ٥٨٢ - ٦٠٤)' },
+      juz29:   { from: 562, to: 581, label: 'جزء تبارك (ص ٥٦٢ - ٥٨١)' },
+      baqarah: { from: 2,   to: 49,  label: 'سورة البقرة (ص ٢ - ٤٩)' }
+    };
+
     const ENCOURAGEMENTS = [
       (name, f) => `ما شاء الله تبارك الله يا ${name}! خطوة مباركة جديدة تُكتب في ميزان ${f ? 'حسناتكِ' : 'حسناتك'}، فهنيئاً ${f ? 'لكِ' : 'لك'} هذا الثبات والاجتهاد في كتاب الله.`,
       (name, f) => `بارك الله في همّت${f ? 'كِ' : 'ك'} يا ${name}! كل آية تحفظ${f ? 'ينها' : 'ها'} اليوم هي نورٌ ${f ? 'لكِ' : 'لك'} في قلب${f ? 'كِ' : 'ك'}، ورفعةٌ في درجات${f ? 'كِ' : 'ك'} يوم القيامة.`,
@@ -813,8 +951,16 @@
       '«اللهم ارزقنا الإخلاص في القول والعمل، واجعلنا من أهل القرآن الذين هم أهلك وخاصتك»'
     ];
 
+    // Offline fallback for page 604 if network is unavailable
+    const OFFLINE_FALLBACK_604 = [
+      { numberInSurah: 1, text: "قُلْ هُوَ ٱللَّهُ أَحَدٌ", surah: { number: 112, name: "سُورَةُ الإِخْلَاصِ" } },
+      { numberInSurah: 2, text: "ٱللَّهُ ٱلصَّمَدُ", surah: { number: 112, name: "سُورَةُ الإِخْلَاصِ" } },
+      { numberInSurah: 3, text: "لَمْ يَلِدْ وَلَمْ يُولَدْ", surah: { number: 112, name: "سُورَةُ الإِخْلَاصِ" } },
+      { numberInSurah: 4, text: "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ", surah: { number: 112, name: "سُورَةُ الإِخْلَاصِ" } }
+    ];
+
     /* =========================================================================
-       UTILITIES
+       2. UTILITIES
        ========================================================================= */
     function toArNum(val) { return String(val).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]); }
     function formatDateKey(d) {
@@ -853,42 +999,49 @@
         .replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي')
         .replace(/[^\u0621-\u063A\u0641-\u064A\s]/g, '').replace(/\s+/g, ' ').trim();
     }
+    function uid() { return 'plan_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7); }
 
     /* =========================================================================
-       APP STATE & STORAGE
+       3. MULTI-PLAN LOCALSTORAGE STATE (ZERO HARDCODED PERSONAL DATA)
        ========================================================================= */
-    const STORAGE_KEY = 'motken_mushaf_v3';
+    const STORAGE_KEY = 'motken_multi_plans_v1';
 
-    function getDefaultState() {
-      const today = new Date();
-      return {
-        darkMode: false,
-        welcomeSeen: false,
-        encIndex: 0,
-        profile: {
-          name: 'Modaser Mohamed',
-          gender: 'male', // 'male' (حافظ) | 'female' (حافظة)
-          age: 32,
-          plan: 'last5',
-          startPage: 505,
-          endPage: 604,
-          pace: 1, // 0.5 | 1 | 2
-          startDate: formatDateKey(addDays(today, -6)),
-          wirdTime: 'مساءً'
-        },
-        completed: {}, // { 'YYYY-MM-DD': { pages: [598], accuracy: 98, completedAt } }
-        mistakes: [],
-        reciter: 'Husary_128kbps',
-        mushafFontSize: 24
-      };
+    function loadAppState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return { darkMode: false, activePlanId: null, reciter: 'Husary_128kbps', mushafFontSize: 24, plans: [] };
+        const parsed = JSON.parse(raw);
+        return {
+          darkMode: !!parsed.darkMode,
+          activePlanId: parsed.activePlanId || (parsed.plans?.[0]?.id || null),
+          reciter: parsed.reciter || 'Husary_128kbps',
+          mushafFontSize: parsed.mushafFontSize || 24,
+          plans: Array.isArray(parsed.plans) ? parsed.plans : []
+        };
+      } catch (e) {
+        return { darkMode: false, activePlanId: null, reciter: 'Husary_128kbps', mushafFontSize: 24, plans: [] };
+      }
     }
 
-    let state = loadState();
+    let appState = loadAppState();
+    function saveAppState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appState)); } catch (e) {}
+    }
+    function getActivePlan() {
+      if (!appState.plans.length) return null;
+      let p = appState.plans.find(x => x.id === appState.activePlanId);
+      if (!p) { p = appState.plans[0]; appState.activePlanId = p.id; saveAppState(); }
+      return p;
+    }
+
+    // Runtime state
     let scheduleList = [];
     let scheduleMap = {};
-    let selectedGenderTemp = state.profile.gender || 'male';
+    let planFormMode = 'create'; // 'create' | 'edit'
+    let editingPlanId = null;
+    let pendingDeletePlanId = null;
+    let selectedGenderTemp = 'male';
 
-    // Calendar & List State
     let currentScheduleView = 'calendar';
     let calYear = new Date().getFullYear();
     let calMonth = new Date().getMonth();
@@ -896,246 +1049,165 @@
     let listFilter = 'all';
     let listPage = 1;
 
-    // Studio State
+    // Studio state
+    const pageMemoryCache = {};
     let studioMode = 'memorize';
-    let currentPage = 598;
+    let currentPage = 604;
     let currentSessionDateKey = null;
     let currentAyahs = [];
     let flatWords = [];
     let revealedSet = new Set();
     let peekedSet = new Set();
+    let tempRevealAll = false;
     let wordPointer = 0;
     let sessionMistakes = 0;
 
-    // Audio & Mic State
+    // Audio & Mic state
     const audioEl = document.getElementById('quranAudio');
     let isPlaying = false;
     let activeAyahIdx = -1;
     let repeatCount = 0;
     let repeatLimit = 1;
+    let repeatPageMode = false;
     let recognition = null;
     let isRecording = false;
     let freeTab = 'surah';
 
-    function loadState() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (!raw) return getDefaultState();
-        const parsed = JSON.parse(raw);
-        return { ...getDefaultState(), ...parsed, profile: { ...getDefaultState().profile, ...(parsed.profile || {}) } };
-      } catch (e) { return getDefaultState(); }
-    }
-    function saveState() {
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
-    }
-
     /* =========================================================================
-       SCHEDULE GENERATION (DATED + DAILY PACE SUPPORT)
+       4. SCHEDULE GENERATOR (REAL GREGORIAN DATES)
        ========================================================================= */
-    function getPlanScopeConfig(profile) {
-      if (profile.plan === 'juz30') return { startPage: 582, endPage: 604, desc: true, label: 'جزء عمّ (ص ٥٨٢ - ٦٠٤)' };
-      if (profile.plan === 'last5') return { startPage: 505, endPage: 604, desc: true, label: 'آخر ٥ أجزاء (ص ٥٠٥ - ٦٠٤)' };
-      if (profile.plan === 'full') return { startPage: 1, endPage: 604, desc: false, label: 'القرآن كاملاً (ص ١ - ٦٠٤)' };
-      const sp = Math.max(1, Math.min(604, Number(profile.startPage) || 1));
-      const ep = Math.max(1, Math.min(604, Number(profile.endPage) || 604));
-      return {
-        startPage: Math.min(sp, ep),
-        endPage: Math.max(sp, ep),
-        desc: sp > ep,
-        label: `نطاق مخصص (ص ${toArNum(sp)} - ${toArNum(ep)})`
-      };
+    function getPlanRange(plan) {
+      if (plan.scopeType !== 'custom' && SCOPE_PRESETS[plan.scopeType]) {
+        const pre = SCOPE_PRESETS[plan.scopeType];
+        return { from: pre.from, to: pre.to, label: plan.planTitle || pre.label };
+      }
+      const f = Math.max(1, Math.min(604, Number(plan.fromPage) || 1));
+      const t = Math.max(1, Math.min(604, Number(plan.toPage) || 604));
+      const mn = Math.min(f, t), mx = Math.max(f, t);
+      return { from: mn, to: mx, label: plan.planTitle || `نطاق مخصص (ص ${toArNum(mn)} - ${toArNum(mx)})` };
     }
 
-    function buildSchedule() {
-      const p = state.profile;
-      const cfg = getPlanScopeConfig(p);
-      const pace = Number(p.pace) || 1;
-      const allPages = [];
-      if (cfg.desc) {
-        for (let pg = cfg.endPage; pg >= cfg.startPage; pg--) allPages.push(pg);
+    function buildScheduleForPlan(plan) {
+      const range = getPlanRange(plan);
+      const pace = Number(plan.pagesPerDay) || 1;
+      const pages = [];
+      if (plan.direction === 'desc') {
+        for (let pg = range.to; pg >= range.from; pg--) pages.push(pg);
       } else {
-        for (let pg = cfg.startPage; pg <= cfg.endPage; pg++) allPages.push(pg);
+        for (let pg = range.from; pg <= range.to; pg++) pages.push(pg);
       }
 
-      const startDate = parseDateKey(p.startDate || formatDateKey(new Date()));
-      scheduleList = [];
-      scheduleMap = {};
+      const startDate = parseDateKey(plan.startDate || formatDateKey(new Date()));
+      const list = [];
+      const map = {};
+      const totalDays = Math.max(1, Math.ceil(pages.length / pace));
 
-      let dayIdx = 0;
-      if (pace === 0.5) {
-        allPages.forEach(pg => {
-          ['النصف الأول', 'النصف الثاني'].forEach(half => {
-            const d = addDays(startDate, dayIdx++);
-            const key = formatDateKey(d);
-            const item = { dateKey: key, date: d, page: pg, label: `ص ${toArNum(pg)} (${half})` };
-            scheduleList.push(item);
-            scheduleMap[key] = item;
-          });
-        });
-      } else if (pace === 2) {
-        for (let i = 0; i < allPages.length; i += 2) {
-          const p1 = allPages[i];
-          const p2 = allPages[i + 1];
-          const d = addDays(startDate, dayIdx++);
-          const key = formatDateKey(d);
-          const item = {
-            dateKey: key,
-            date: d,
-            page: p1,
-            label: p2 ? `ص ${toArNum(p1)} - ${toArNum(p2)}` : `ص ${toArNum(p1)}`
-          };
-          scheduleList.push(item);
-          scheduleMap[key] = item;
+      for (let dIdx = 0; dIdx < totalDays; dIdx++) {
+        const startF = dIdx * pace;
+        const endF = Math.min(pages.length, (dIdx + 1) * pace);
+        const firstIdx = Math.min(pages.length - 1, Math.floor(startF));
+        const lastIdx = Math.min(pages.length - 1, Math.max(firstIdx, Math.ceil(endF) - 1));
+        const pFirst = pages[firstIdx];
+        const pLast = pages[lastIdx];
+
+        let label = pFirst === pLast ? `ص ${toArNum(pFirst)}` : `ص ${toArNum(pFirst)} - ${toArNum(pLast)}`;
+        if (pace === 0.5) {
+          label = `ص ${toArNum(pFirst)} (${dIdx % 2 === 0 ? 'النصف الأول' : 'النصف الثاني'})`;
         }
-      } else {
-        allPages.forEach(pg => {
-          const d = addDays(startDate, dayIdx++);
-          const key = formatDateKey(d);
-          const item = { dateKey: key, date: d, page: pg, label: `ص ${toArNum(pg)}` };
-          scheduleList.push(item);
-          scheduleMap[key] = item;
-        });
+
+        const dateObj = addDays(startDate, dIdx);
+        const key = formatDateKey(dateObj);
+        const item = { dateKey: key, date: dateObj, page: pFirst, lastPage: pLast, label };
+        list.push(item);
+        map[key] = item;
+      }
+      return { list, map, totalPages: pages.length };
+    }
+
+    /* =========================================================================
+       5. APP ROUTING: ONBOARDING VS DASHBOARD
+       ========================================================================= */
+    function renderApp() {
+      const plan = getActivePlan();
+      const hasPlan = !!plan;
+
+      document.getElementById('onboardingView').classList.toggle('hidden', hasPlan);
+      document.getElementById('mainHeader').classList.toggle('hidden', !hasPlan);
+      document.getElementById('dashboardView').classList.toggle('hidden', !hasPlan);
+
+      if (!hasPlan) return;
+
+      const built = buildScheduleForPlan(plan);
+      scheduleList = built.list;
+      scheduleMap = built.map;
+
+      renderDashboard(plan, built.totalPages);
+
+      if (!plan.welcomeSeen) {
+        setTimeout(() => openWelcomeLetter(), 250);
       }
     }
 
-    /* =========================================================================
-       NEW FEATURE 1: BIG MOTIVATIONAL WELCOME LETTER
-       ========================================================================= */
-    function openWelcomeLetter() {
-      buildSchedule();
-      const p = state.profile;
-      const isF = p.gender === 'female';
-      const cfg = getPlanScopeConfig(p);
-      const totalPages = Math.abs(cfg.endPage - cfg.startPage) + 1;
-      const startObj = scheduleList[0]?.date || new Date();
-      const endObj = scheduleList[scheduleList.length - 1]?.date || new Date();
-
-      document.getElementById('welcomeTitle').textContent =
-        isF ? `أهلاً بكِ يا ${p.name} في رحلة الإتقان` : `أهلاً بك يا ${p.name} في رحلة الإتقان`;
-
-      document.getElementById('welcomeBody').innerHTML = `
-        <p>يا ${p.name}، هنيئاً ${isF ? 'لكِ' : 'لك'} هذه النية الطيبة وهذا العزم المبارك على حفظ كتاب الله وملازمته؛ فقد اخترت${isF ? 'ِ' : ''} أشرف طريقٍ وأعظم صحبةٍ تُنير القلب وتبارك العمر.</p>
-        <p>تذكّر${isF ? 'ي' : ''} دائماً أن طريق الحفظ يُبنى بـ <strong>الاستمرار والسعي والمداومة والمجاهدة</strong>، لا بالاستعجال؛ فالنبي ﷺ أخبرنا أن <em>«أحبّ الأعمال إلى الله أدومها وإن قلّ»</em>، وقليلٌ دائمٌ خيرٌ من كثيرٍ منقطع.</p>
-        <p>اجعل${isF ? 'ي' : ''} وردك${isF ? 'ِ' : ''} اليومي موعداً ثابتاً مع الله لا تُفرّط${isF ? 'ين' : ''} فيه، وابدأ${isF ? 'ي' : ''} بالاستماع والتكرار بمصحف المدينة المنورة، ثم التسميع، وستجد${isF ? 'ين' : ''} أثر البركة والسكينة يملأ يومك${isF ? 'ِ' : ''}.</p>
-      `;
-
-      document.getElementById('welStartDate').textContent = formatArabicShortDate(startObj);
-      document.getElementById('welEndDate').textContent = formatArabicShortDate(endObj);
-      document.getElementById('welPagesCount').textContent = `${toArNum(totalPages)} صفحة`;
-
-      document.getElementById('welcomeDua').textContent = isF
-        ? `«اللهم وفّق ${p.name} وبارك في وقتها وحفظها، واشرح صدرها للقرآن، وثبّتها على المداومة حتى تختمه متقنةً عاملةً به»`
-        : `«اللهم وفّق ${p.name} وبارك في وقته وحفظه، واشرح صدره للقرآن، وثبّته على المداومة حتى يختمه متقناً عاملاً به»`;
-
-      document.getElementById('welcomeLetterModal').classList.remove('hidden');
-    }
-
-    function closeWelcomeLetter() {
-      state.welcomeSeen = true;
-      saveState();
-      document.getElementById('welcomeLetterModal').classList.add('hidden');
-    }
-
-    /* =========================================================================
-       NEW FEATURE 2: PERSONALIZED ENCOURAGEMENT ON EVERY WIRD COMPLETION
-       ========================================================================= */
-    function showEncouragementModal(pageLabel, dateObj, accuracy) {
-      const p = state.profile;
-      const isF = p.gender === 'female';
-      const idx = (state.encIndex || 0) % ENCOURAGEMENTS.length;
-      const msg = ENCOURAGEMENTS[idx](p.name, isF);
-      const dua = ENCOURAGEMENT_DUAS[idx % ENCOURAGEMENT_DUAS.length];
-
-      state.encIndex = idx + 1;
-      saveState();
-
-      document.getElementById('encTitle').textContent = isF
-        ? `أحسنتِ يا ${p.name}!`
-        : `أحسنت يا ${p.name}!`;
-      document.getElementById('encMessage').textContent = msg;
-      document.getElementById('encPage').textContent = pageLabel;
-      document.getElementById('encAcc').textContent = `${toArNum(accuracy)}%`;
-      document.getElementById('encStreak').textContent = `🔥 ${toArNum(calculateStreak())}`;
-      document.getElementById('encDate').textContent = `📅 ${formatArabicFullDate(dateObj)}`;
-      document.getElementById('encDua').textContent = dua;
-
-      document.getElementById('encouragementModal').classList.remove('hidden');
-    }
-
-    function closeEncouragementModal() {
-      document.getElementById('encouragementModal').classList.add('hidden');
-      if (!document.getElementById('studioView').classList.contains('hidden')) {
-        exitStudio();
-      } else {
-        renderDashboard();
-      }
-    }
-
-    /* =========================================================================
-       DASHBOARD & STATS
-       ========================================================================= */
-    function calculateStreak() {
+    function calculateStreak(plan) {
       let streak = 0;
       const todayKey = formatDateKey(new Date());
-      let d = state.completed[todayKey] ? new Date() : addDays(new Date(), -1);
-      while (state.completed[formatDateKey(d)]) {
+      let d = plan.completedDays[todayKey] ? new Date() : addDays(new Date(), -1);
+      while (plan.completedDays[formatDateKey(d)]) {
         streak++;
         d = addDays(d, -1);
       }
       return streak;
     }
 
-    function renderDashboard() {
-      buildSchedule();
-      const p = state.profile;
-      const isF = p.gender === 'female';
-      const cfg = getPlanScopeConfig(p);
+    function renderDashboard(plan, totalPages) {
+      const isF = plan.gender === 'female';
+      const range = getPlanRange(plan);
       const totalDays = scheduleList.length;
       const startObj = scheduleList[0]?.date || new Date();
       const endObj = scheduleList[totalDays - 1]?.date || new Date();
 
-      document.getElementById('greetingText').textContent = `مرحباً يا ${p.name}`;
-      document.getElementById('genderAgeBadge').textContent = `${isF ? 'حافظة' : 'حافظ'} • ${toArNum(p.age)} سنة`;
-      document.getElementById('wirdTimeBadge').textContent = `وقت الورد: ${p.wirdTime}`;
-      document.getElementById('planSummaryText').textContent =
-        `${cfg.label} • ${formatArabicShortDate(startObj)} ← ${formatArabicShortDate(endObj)}`;
+      document.getElementById('headerActiveName').textContent = plan.learnerName;
+      document.getElementById('greetingText').textContent = isF ? `مرحباً بكِ يا ${plan.learnerName}` : `مرحباً بك يا ${plan.learnerName}`;
+      document.getElementById('genderAgeBadge').textContent = `${isF ? 'حافظة' : 'حافظ'}${plan.age ? ` • ${toArNum(plan.age)} سنة` : ''}`;
+      document.getElementById('wirdTimeBadge').textContent = `وقت الورد: ${plan.wirdTime}`;
+      document.getElementById('planSummaryText').textContent = `${range.label} • ${formatArabicShortDate(startObj)} ← ${formatArabicShortDate(endObj)}`;
 
-      const doneItems = scheduleList.filter(i => state.completed[i.dateKey]);
+      const doneItems = scheduleList.filter(i => plan.completedDays[i.dateKey]);
       const daysDone = doneItems.length;
-      const pagesDone = Math.round(daysDone * (Number(p.pace) || 1) * 10) / 10;
+      const pagesDone = Math.min(totalPages, Math.round(daysDone * (Number(plan.pagesPerDay) || 1) * 10) / 10);
       const pct = totalDays ? Math.round((daysDone / totalDays) * 100) : 0;
 
       let accSum = 0, accCnt = 0;
       doneItems.forEach(i => {
-        const r = state.completed[i.dateKey];
+        const r = plan.completedDays[i.dateKey];
         if (r && typeof r.accuracy === 'number') { accSum += r.accuracy; accCnt++; }
       });
       const avgAcc = accCnt ? Math.round(accSum / accCnt) : 0;
 
       document.getElementById('statDaysDone').textContent = toArNum(daysDone);
       document.getElementById('statPagesDone').textContent = toArNum(pagesDone);
-      document.getElementById('statStreak').textContent = `🔥 ${toArNum(calculateStreak())}`;
+      document.getElementById('statStreak').textContent = `🔥 ${toArNum(calculateStreak(plan))}`;
       document.getElementById('statAccuracy').textContent = `${toArNum(avgAcc)}%`;
       document.getElementById('progressLabel').textContent = `${toArNum(pct)}% (${toArNum(daysDone)} / ${toArNum(totalDays)} يوم)`;
       document.getElementById('progressBar').style.width = `${pct}%`;
-      document.getElementById('mistakesCountBadge').textContent = toArNum(state.mistakes.length);
+      document.getElementById('mistakesCountBadge').textContent = toArNum((plan.mistakes || []).length);
 
-      renderTodayCard();
-      renderCalendar();
-      renderScheduleList();
+      renderTodayCard(plan);
+      renderCalendar(plan);
+      renderScheduleList(plan);
     }
 
-    function getTodayOrNextWird() {
+    function getTodayOrNextWird(plan) {
       const todayKey = formatDateKey(new Date());
       if (scheduleMap[todayKey]) return scheduleMap[todayKey];
-      return scheduleList.find(i => !state.completed[i.dateKey]) || scheduleList[0];
+      return scheduleList.find(i => !plan.completedDays[i.dateKey]) || scheduleList[0];
     }
 
-    function renderTodayCard() {
-      const item = getTodayOrNextWird();
+    function renderTodayCard(plan) {
+      const item = getTodayOrNextWird(plan);
       if (!item) return;
       const isToday = item.dateKey === formatDateKey(new Date());
-      const rec = state.completed[item.dateKey];
+      const rec = plan.completedDays[item.dateKey];
 
       document.getElementById('todayDateLabel').textContent = isToday
         ? `ورد اليوم • ${formatArabicFullDate(item.date)}`
@@ -1144,7 +1216,7 @@
 
       const badge = document.getElementById('todayStatusBadge');
       if (rec) {
-        badge.textContent = `✓ مُتقن (${toArNum(rec.accuracy || 100)}%)`;
+        badge.textContent = `تم الإنجاز ✓ (${toArNum(rec.accuracy || 100)}%)`;
         badge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-emerald-400/25 text-emerald-100 border border-emerald-300/40';
       } else {
         badge.textContent = 'قيد الانتظار';
@@ -1153,12 +1225,317 @@
     }
 
     function openTodayWird(mode) {
-      const item = getTodayOrNextWird();
+      const plan = getActivePlan();
+      if (!plan) return;
+      const item = getTodayOrNextWird(plan);
       if (item) openStudio(item.page, mode, item.dateKey);
     }
 
     /* =========================================================================
-       CALENDAR & LIST SCHEDULE
+       6. MULTI-PLAN MANAGER, CREATE/EDIT/DELETE & JSON BACKUP
+       ========================================================================= */
+    function closeModal(id) { document.getElementById(id).classList.add('hidden'); }
+
+    function openPlansManagerModal() {
+      const box = document.getElementById('plansListContainer');
+      box.innerHTML = '';
+
+      appState.plans.forEach(p => {
+        const isActive = p.id === appState.activePlanId;
+        const isF = p.gender === 'female';
+        const built = buildScheduleForPlan(p);
+        const doneCount = built.list.filter(i => p.completedDays[i.dateKey]).length;
+        const pct = built.list.length ? Math.round((doneCount / built.list.length) * 100) : 0;
+        const range = getPlanRange(p);
+
+        const card = document.createElement('div');
+        card.className = `p-3.5 rounded-2xl border-2 transition ${isActive ? 'bg-emeraldMain/10 dark:bg-emeraldMain/25 border-emeraldMain dark:border-goldWarm' : 'bg-ivoryBg dark:bg-darkSurface border-goldWarm/30'}`;
+        card.innerHTML = `
+          <div class="flex items-start justify-between gap-2 mb-2">
+            <div class="min-w-0 cursor-pointer flex-1" onclick="switchActivePlan('${p.id}')">
+              <div class="flex items-center gap-1.5">
+                <span class="font-black text-sm text-emeraldDeep dark:text-white truncate">${p.learnerName}</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-parchment dark:bg-darkCard text-emeraldMain dark:text-goldWarm border border-goldWarm/40">${isF ? 'حافظة' : 'حافظ'}</span>
+                ${isActive ? '<span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-emeraldMain text-white">نشطة</span>' : ''}
+              </div>
+              <div class="text-[11px] font-semibold text-gray-600 dark:text-gray-300 mt-0.5 truncate">${range.label}</div>
+            </div>
+            <div class="flex items-center gap-1 shrink-0">
+              <button onclick="openPlanFormModal('edit', '${p.id}')" title="تعديل" class="w-8 h-8 rounded-lg bg-white dark:bg-darkCard border border-goldWarm/40 text-xs">✏️</button>
+              <button onclick="requestDeletePlan('${p.id}')" title="حذف" class="w-8 h-8 rounded-lg bg-rose-50 dark:bg-rose-900/30 border border-rose-300 text-xs">🗑️</button>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <div class="flex-1 h-2 bg-white dark:bg-darkBg rounded-full overflow-hidden border border-goldWarm/25">
+              <div class="h-full bg-gradient-to-l from-emeraldMain to-goldWarm" style="width:${pct}%"></div>
+            </div>
+            <span class="text-[11px] font-extrabold text-emeraldMain dark:text-goldWarm">${toArNum(pct)}%</span>
+          </div>
+          ${!isActive ? `<button onclick="switchActivePlan('${p.id}')" class="mt-2.5 w-full py-1.5 rounded-xl bg-emeraldMain text-white text-xs font-bold">فتح هذه الخطة</button>` : ''}
+        `;
+        box.appendChild(card);
+      });
+
+      document.getElementById('plansManagerModal').classList.remove('hidden');
+    }
+
+    function switchActivePlan(planId) {
+      appState.activePlanId = planId;
+      saveAppState();
+      selectedCalDateKey = null;
+      listPage = 1;
+      closeModal('plansManagerModal');
+      renderApp();
+      const p = getActivePlan();
+      if (p) showToast(`✓ تم التبديل إلى خطة ${p.learnerName}`);
+    }
+
+    function selectGender(g) {
+      selectedGenderTemp = g;
+      document.getElementById('genderMaleBtn').className = g === 'male'
+        ? 'py-2.5 rounded-xl border-2 border-emeraldMain bg-emeraldMain text-white text-xs font-extrabold transition'
+        : 'py-2.5 rounded-xl border-2 border-goldWarm/40 bg-ivoryBg dark:bg-darkSurface text-gray-700 dark:text-gray-300 text-xs font-extrabold transition';
+      document.getElementById('genderFemaleBtn').className = g === 'female'
+        ? 'py-2.5 rounded-xl border-2 border-emeraldMain bg-emeraldMain text-white text-xs font-extrabold transition'
+        : 'py-2.5 rounded-xl border-2 border-goldWarm/40 bg-ivoryBg dark:bg-darkSurface text-gray-700 dark:text-gray-300 text-xs font-extrabold transition';
+    }
+
+    function openPlanFormModal(mode, planId = null) {
+      planFormMode = mode;
+      editingPlanId = planId;
+      closeModal('plansManagerModal');
+
+      if (mode === 'edit' && planId) {
+        const p = appState.plans.find(x => x.id === planId);
+        if (!p) return;
+        document.getElementById('planFormTitle').textContent = '✏️ تعديل الخطة';
+        document.getElementById('inpLearnerName').value = p.learnerName;
+        document.getElementById('inpAge').value = p.age || '';
+        selectGender(p.gender || 'male');
+        document.getElementById('inpPlanTitle').value = p.planTitle || '';
+        document.getElementById('inpScopeType').value = p.scopeType || 'last5';
+        document.getElementById('inpFromPage').value = p.fromPage || 582;
+        document.getElementById('inpToPage').value = p.toPage || 604;
+        document.getElementById('inpDirection').value = p.direction || 'desc';
+        document.getElementById('inpPagesPerDay').value = String(p.pagesPerDay || 1);
+        document.getElementById('inpStartDate').value = p.startDate || formatDateKey(new Date());
+        document.getElementById('inpWirdTime').value = p.wirdTime || 'مساءً';
+      } else {
+        document.getElementById('planFormTitle').textContent = '✨ إنشاء خطة جديدة';
+        document.getElementById('inpLearnerName').value = '';
+        document.getElementById('inpAge').value = '';
+        selectGender('male');
+        document.getElementById('inpPlanTitle').value = '';
+        document.getElementById('inpScopeType').value = 'last5';
+        document.getElementById('inpFromPage').value = 582;
+        document.getElementById('inpToPage').value = 604;
+        document.getElementById('inpDirection').value = 'desc';
+        document.getElementById('inpPagesPerDay').value = '1';
+        document.getElementById('inpStartDate').value = formatDateKey(new Date());
+        document.getElementById('inpWirdTime').value = 'مساءً';
+      }
+
+      onScopeTypeChange();
+      document.getElementById('planFormModal').classList.remove('hidden');
+    }
+
+    function onScopeTypeChange() {
+      const val = document.getElementById('inpScopeType').value;
+      document.getElementById('customRangeFields').classList.toggle('hidden', val !== 'custom');
+      updateEstimatedEndDate();
+    }
+
+    function updateEstimatedEndDate() {
+      const scopeType = document.getElementById('inpScopeType').value;
+      const fromPage = Number(document.getElementById('inpFromPage').value) || 1;
+      const toPage = Number(document.getElementById('inpToPage').value) || 604;
+      const pace = Number(document.getElementById('inpPagesPerDay').value) || 1;
+      const startVal = document.getElementById('inpStartDate').value || formatDateKey(new Date());
+
+      const range = getPlanRange({ scopeType, fromPage, toPage });
+      const pages = Math.abs(range.to - range.from) + 1;
+      const days = Math.max(1, Math.ceil(pages / pace));
+      const endObj = addDays(parseDateKey(startVal), days - 1);
+      document.getElementById('estimatedEndDateText').textContent = `${formatArabicShortDate(endObj)} (${toArNum(days)} يوم)`;
+    }
+
+    function submitPlanForm() {
+      const learnerName = document.getElementById('inpLearnerName').value.trim();
+      if (!learnerName) {
+        showToast('يرجى كتابة اسم الحافظ أو الحافظة أولاً');
+        return;
+      }
+
+      const payload = {
+        learnerName,
+        gender: selectedGenderTemp,
+        age: Number(document.getElementById('inpAge').value) || null,
+        planTitle: document.getElementById('inpPlanTitle').value.trim(),
+        scopeType: document.getElementById('inpScopeType').value,
+        fromPage: Number(document.getElementById('inpFromPage').value) || 1,
+        toPage: Number(document.getElementById('inpToPage').value) || 604,
+        direction: document.getElementById('inpDirection').value,
+        pagesPerDay: Number(document.getElementById('inpPagesPerDay').value) || 1,
+        startDate: document.getElementById('inpStartDate').value || formatDateKey(new Date()),
+        wirdTime: document.getElementById('inpWirdTime').value
+      };
+
+      if (planFormMode === 'edit' && editingPlanId) {
+        const idx = appState.plans.findIndex(x => x.id === editingPlanId);
+        if (idx >= 0) {
+          appState.plans[idx] = { ...appState.plans[idx], ...payload };
+          appState.activePlanId = editingPlanId;
+        }
+        saveAppState();
+        closeModal('planFormModal');
+        renderApp();
+        showToast('✓ تم تحديث الخطة بنجاح');
+      } else {
+        const newPlan = {
+          id: uid(),
+          ...payload,
+          completedDays: {},
+          mistakes: [],
+          welcomeSeen: false,
+          encIndex: 0
+        };
+        appState.plans.push(newPlan);
+        appState.activePlanId = newPlan.id;
+        saveAppState();
+        closeModal('planFormModal');
+        renderApp();
+      }
+    }
+
+    function requestDeletePlan(planId) {
+      const p = appState.plans.find(x => x.id === planId);
+      if (!p) return;
+      pendingDeletePlanId = planId;
+      document.getElementById('confirmDeleteText').textContent = `سيتم حذف خطة "${p.learnerName}" وجميع بيانات التقدم الخاصة بها نهائياً.`;
+      document.getElementById('confirmDeleteModal').classList.remove('hidden');
+    }
+
+    function executeDeletePlan() {
+      if (!pendingDeletePlanId) return;
+      appState.plans = appState.plans.filter(x => x.id !== pendingDeletePlanId);
+      if (appState.activePlanId === pendingDeletePlanId) {
+        appState.activePlanId = appState.plans[0]?.id || null;
+      }
+      pendingDeletePlanId = null;
+      saveAppState();
+      closeModal('confirmDeleteModal');
+      closeModal('plansManagerModal');
+      renderApp();
+      showToast('تم حذف الخطة');
+    }
+
+    function exportBackupJSON() {
+      const blob = new Blob([JSON.stringify(appState, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `motken-backup-${formatDateKey(new Date())}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('✓ تم تصدير النسخة الاحتياطية');
+    }
+
+    function importBackupJSON(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const data = JSON.parse(e.target.result);
+          if (!Array.isArray(data.plans)) throw new Error('Invalid');
+          appState = {
+            darkMode: !!data.darkMode,
+            activePlanId: data.activePlanId || data.plans[0]?.id || null,
+            reciter: data.reciter || 'Husary_128kbps',
+            mushafFontSize: data.mushafFontSize || 24,
+            plans: data.plans
+          };
+          saveAppState();
+          applyDarkMode();
+          closeModal('plansManagerModal');
+          renderApp();
+          showToast('✓ تم استيراد الخطط بنجاح');
+        } catch (err) {
+          showToast('ملف النسخة الاحتياطية غير صالح');
+        }
+      };
+      reader.readAsText(file);
+      event.target.value = '';
+    }
+
+    /* =========================================================================
+       7. BIG PERSONALIZED WELCOME LETTER & COMPLETION ENCOURAGEMENT
+       ========================================================================= */
+    function openWelcomeLetter() {
+      const plan = getActivePlan();
+      if (!plan) return;
+      const isF = plan.gender === 'female';
+      const built = buildScheduleForPlan(plan);
+      const startObj = built.list[0]?.date || new Date();
+      const endObj = built.list[built.list.length - 1]?.date || new Date();
+
+      document.getElementById('welcomeTitle').textContent = isF
+        ? `أهلاً بكِ يا حافظة كتاب الله ${plan.learnerName}`
+        : `أهلاً بك يا حافظ كتاب الله ${plan.learnerName}`;
+
+      document.getElementById('welcomeBody').innerHTML = `
+        <p>يا ${plan.learnerName}، هنيئاً ${isF ? 'لكِ' : 'لك'} هذه النية الصادقة والعزيمة المباركة على حفظ كتاب الله؛ فقد اخترت${isF ? 'ِ' : ''} أشرف طريقٍ وأعظم صحبةٍ تُنير القلب وتبارك العمر.</p>
+        <p>تذكّر${isF ? 'ي' : ''} دائماً أن طريق الحفظ يُبنى بـ <strong>المداومة والمجاهدة والسعي اليومي</strong>، فالنبي ﷺ أخبرنا أن <em>«أحبّ الأعمال إلى الله أدومها وإن قلّ»</em>، وقليلٌ دائمٌ خيرٌ من كثيرٍ منقطع.</p>
+        <p>ابدأ${isF ? 'ي' : ''} وردك${isF ? 'ِ' : ''} اليومي بالاستماع والتكرار بمصحف المدينة المنورة، ثم انتقل${isF ? 'ي' : ''} مباشرةً للتسميع، وستجد${isF ? 'ين' : ''} بركة القرآن تملأ يومك${isF ? 'ِ' : ''} سكينةً وتوفيقاً.</p>
+      `;
+
+      document.getElementById('welStartDate').textContent = formatArabicShortDate(startObj);
+      document.getElementById('welEndDate').textContent = formatArabicShortDate(endObj);
+      document.getElementById('welPagesCount').textContent = `${toArNum(built.totalPages)} صفحة`;
+      document.getElementById('welDailyPace').textContent = `${toArNum(plan.pagesPerDay)} ص/يوم`;
+
+      document.getElementById('welcomeDua').textContent = isF
+        ? `«اللهم وفّق ${plan.learnerName} وبارك في وقتها وحفظها، واشرح صدرها للقرآن، وثبّتها على المداومة حتى تختمه متقنةً عاملةً به»`
+        : `«اللهم وفّق ${plan.learnerName} وبارك في وقته وحفظه، واشرح صدره للقرآن، وثبّته على المداومة حتى يختمه متقناً عاملاً به»`;
+
+      document.getElementById('welcomeLetterModal').classList.remove('hidden');
+    }
+
+    function closeWelcomeLetter() {
+      const plan = getActivePlan();
+      if (plan) { plan.welcomeSeen = true; saveAppState(); }
+      closeModal('welcomeLetterModal');
+    }
+
+    function showEncouragementModal(pageLabel, accuracy) {
+      const plan = getActivePlan();
+      if (!plan) return;
+      const isF = plan.gender === 'female';
+      const idx = (plan.encIndex || 0) % ENCOURAGEMENTS.length;
+      plan.encIndex = idx + 1;
+      saveAppState();
+
+      document.getElementById('encTitle').textContent = isF ? `أحسنتِ يا ${plan.learnerName}!` : `أحسنت يا ${plan.learnerName}!`;
+      document.getElementById('encMessage').textContent = ENCOURAGEMENTS[idx](plan.learnerName, isF);
+      document.getElementById('encPage').textContent = pageLabel;
+      document.getElementById('encAcc').textContent = `${toArNum(accuracy)}%`;
+      document.getElementById('encStreak').textContent = `🔥 ${toArNum(calculateStreak(plan))}`;
+      document.getElementById('encDua').textContent = ENCOURAGEMENT_DUAS[idx % ENCOURAGEMENT_DUAS.length];
+
+      document.getElementById('encouragementModal').classList.remove('hidden');
+    }
+
+    function closeEncouragementModal() {
+      closeModal('encouragementModal');
+      if (!document.getElementById('studioView').classList.contains('hidden')) {
+        exitStudio();
+      } else {
+        renderApp();
+      }
+    }
+
+    /* =========================================================================
+       8. INTERACTIVE CALENDAR & DATE LIST
        ========================================================================= */
     function switchScheduleView(view) {
       currentScheduleView = view;
@@ -1176,17 +1553,18 @@
       calMonth += delta;
       if (calMonth < 0) { calMonth = 11; calYear--; }
       if (calMonth > 11) { calMonth = 0; calYear++; }
-      renderCalendar();
+      const plan = getActivePlan();
+      if (plan) renderCalendar(plan);
     }
 
-    function renderCalendar() {
+    function renderCalendar(plan) {
       document.getElementById('calendarMonthTitle').textContent = `${AR_MONTHS[calMonth]} ${toArNum(calYear)}`;
       const grid = document.getElementById('calendarGrid');
       grid.innerHTML = '';
 
       const firstDay = new Date(calYear, calMonth, 1);
       const daysInMonth = new Date(calYear, calMonth + 1, 0).getDate();
-      const startOffset = (firstDay.getDay() + 1) % 7; // Sat = 0
+      const startOffset = (firstDay.getDay() + 1) % 7;
       const todayKey = formatDateKey(new Date());
 
       for (let i = 0; i < startOffset; i++) {
@@ -1199,7 +1577,7 @@
         const dateObj = new Date(calYear, calMonth, d);
         const key = formatDateKey(dateObj);
         const item = scheduleMap[key];
-        const done = !!state.completed[key];
+        const done = !!plan.completedDays[key];
         const isToday = key === todayKey;
         const isMissed = item && !done && key < todayKey;
         const isSelected = key === selectedCalDateKey;
@@ -1209,11 +1587,11 @@
 
         if (item) {
           if (done) cls += 'bg-emeraldMain text-white shadow-sm ';
-          else if (isToday) cls += 'bg-amber-100 dark:bg-amber-900/40 text-emeraldDeep dark:text-goldBright border-2 border-goldWarm ';
-          else if (isMissed) cls += 'bg-rose-50 dark:bg-rose-900/25 text-rose-800 dark:text-rose-200 border border-rose-300 ';
+          else if (isToday) cls += 'bg-amber-100 dark:bg-amber-900/40 text-emeraldDeep dark:text-goldWarm border-2 border-goldWarm ';
+          else if (isMissed) cls += 'bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200 border border-amber-300 ';
           else cls += 'bg-parchment dark:bg-darkSurface text-emeraldDeep dark:text-gray-200 border border-goldWarm/30 ';
-          if (isSelected) cls += 'ring-2 ring-offset-1 ring-emeraldMain dark:ring-goldBright ';
-          cell.onclick = () => selectCalendarDate(key);
+          if (isSelected) cls += 'ring-2 ring-offset-1 ring-emeraldMain dark:ring-goldWarm ';
+          cell.onclick = () => { selectedCalDateKey = key; renderCalendar(plan); renderSelectedCalPanel(plan, key); };
         } else {
           cls += 'bg-gray-50/70 dark:bg-darkBg/40 text-gray-400 dark:text-gray-600 cursor-default ';
         }
@@ -1221,33 +1599,29 @@
         cell.className = cls;
         cell.innerHTML = `
           <span class="text-xs font-extrabold leading-none">${toArNum(d)}</span>
-          ${item ? `<span class="text-[10px] font-bold mt-1 leading-none ${done ? 'text-goldBright' : ''}">ص ${toArNum(item.page)}</span>` : ''}
+          ${item ? `<span class="text-[10px] font-bold mt-1 leading-none ${done ? 'text-amber-200' : ''}">ص ${toArNum(item.page)}</span>` : ''}
           ${done ? `<span class="absolute top-0.5 left-1 text-[9px] text-emerald-200">✓</span>` : ''}
         `;
         grid.appendChild(cell);
       }
 
       if (selectedCalDateKey && scheduleMap[selectedCalDateKey]) {
-        renderSelectedCalPanel(selectedCalDateKey);
+        renderSelectedCalPanel(plan, selectedCalDateKey);
+      } else {
+        document.getElementById('calendarSelectedPanel').classList.add('hidden');
       }
     }
 
-    function selectCalendarDate(key) {
-      selectedCalDateKey = key;
-      renderCalendar();
-      renderSelectedCalPanel(key);
-    }
-
-    function renderSelectedCalPanel(key) {
+    function renderSelectedCalPanel(plan, key) {
       const item = scheduleMap[key];
       const panel = document.getElementById('calendarSelectedPanel');
       if (!item) { panel.classList.add('hidden'); return; }
       panel.classList.remove('hidden');
 
-      const done = state.completed[key];
+      const done = plan.completedDays[key];
       document.getElementById('selDateTitle').textContent = `${formatArabicFullDate(item.date)} • ${item.label}`;
       document.getElementById('selDateMeta').textContent = done
-        ? `تم الإتمام بدقة ${toArNum(done.accuracy || 100)}%`
+        ? `تم الإنجاز بدقة ${toArNum(done.accuracy || 100)}%`
         : 'مصحف المدينة المنورة — جاهز للحفظ والتسميع';
 
       const st = document.getElementById('selDateStatus');
@@ -1264,32 +1638,33 @@
     }
 
     function setListFilter(f) {
-      listFilter = f;
-      listPage = 1;
+      listFilter = f; listPage = 1;
       ['all', 'pending', 'done'].forEach(x => {
         const cap = x.charAt(0).toUpperCase() + x.slice(1);
         document.getElementById(`filter${cap}Btn`).className = x === f
           ? 'px-3 py-1 rounded-lg text-xs font-bold bg-emeraldMain text-white'
           : 'px-3 py-1 rounded-lg text-xs font-bold text-emeraldDeep dark:text-gray-300';
       });
-      renderScheduleList();
+      const plan = getActivePlan();
+      if (plan) renderScheduleList(plan);
     }
 
     function changeListPage(delta) {
-      const total = getFilteredSchedule().length;
-      const maxP = Math.max(1, Math.ceil(total / 10));
+      const plan = getActivePlan();
+      if (!plan) return;
+      const maxP = Math.max(1, Math.ceil(getFilteredSchedule(plan).length / 10));
       listPage = Math.max(1, Math.min(maxP, listPage + delta));
-      renderScheduleList();
+      renderScheduleList(plan);
     }
 
-    function getFilteredSchedule() {
-      if (listFilter === 'done') return scheduleList.filter(i => state.completed[i.dateKey]);
-      if (listFilter === 'pending') return scheduleList.filter(i => !state.completed[i.dateKey]);
+    function getFilteredSchedule(plan) {
+      if (listFilter === 'done') return scheduleList.filter(i => plan.completedDays[i.dateKey]);
+      if (listFilter === 'pending') return scheduleList.filter(i => !plan.completedDays[i.dateKey]);
       return scheduleList;
     }
 
-    function renderScheduleList() {
-      const filtered = getFilteredSchedule();
+    function renderScheduleList(plan) {
+      const filtered = getFilteredSchedule(plan);
       const maxP = Math.max(1, Math.ceil(filtered.length / 10));
       if (listPage > maxP) listPage = maxP;
       const start = (listPage - 1) * 10;
@@ -1305,21 +1680,21 @@
       const todayKey = formatDateKey(new Date());
 
       slice.forEach(item => {
-        const done = state.completed[item.dateKey];
+        const done = plan.completedDays[item.dateKey];
         const isToday = item.dateKey === todayKey;
         const card = document.createElement('div');
         card.className = `p-3.5 rounded-2xl border space-y-2.5 ${isToday ? 'bg-amber-50/80 dark:bg-amber-900/20 border-2 border-goldWarm' : 'bg-ivoryBg dark:bg-darkSurface border-goldWarm/25'}`;
         card.innerHTML = `
           <div class="flex items-start justify-between gap-2">
             <div>
-              <div class="text-sm font-extrabold text-emeraldDeep dark:text-white">${formatArabicFullDate(item.date)} • <span class="text-amber-700 dark:text-goldBright">${item.label}</span></div>
+              <div class="text-sm font-extrabold text-emeraldDeep dark:text-white">${formatArabicFullDate(item.date)} • <span class="text-amber-700 dark:text-goldWarm">${item.label}</span></div>
               <div class="text-[11px] font-semibold text-gray-500 dark:text-gray-400 mt-0.5">${done ? `دقة: ${toArNum(done.accuracy || 100)}%` : 'مصحف المدينة المنورة'}</div>
             </div>
-            <span class="px-2.5 py-1 rounded-full text-[11px] font-bold shrink-0 ${done ? 'bg-emeraldMain text-white' : 'bg-white dark:bg-darkCard text-gray-600 dark:text-gray-300 border border-goldWarm/30'}">${done ? '✓ مكتمل' : (isToday ? 'ورد اليوم' : 'قيد الانتظار')}</span>
+            <span class="px-2.5 py-1 rounded-full text-[11px] font-bold shrink-0 ${done ? 'bg-emeraldMain text-white' : 'bg-white dark:bg-darkCard text-gray-600 dark:text-gray-300 border border-goldWarm/30'}">${done ? '✓ مكتمل' : (isToday ? 'اليوم' : 'قيد الانتظار')}</span>
           </div>
           <div class="grid grid-cols-3 gap-2">
-            <button onclick="openStudio(${item.page}, 'memorize', '${item.dateKey}')" class="py-2 rounded-xl bg-white dark:bg-darkCard border border-emeraldMain/35 text-emeraldMain dark:text-goldBright font-bold text-xs">📖 حفظ الورد</button>
-            <button onclick="openStudio(${item.page}, 'recite', '${item.dateKey}')" class="py-2 rounded-xl bg-emeraldMain text-white font-bold text-xs">🎙️ تسميع الورد</button>
+            <button onclick="openStudio(${item.page}, 'memorize', '${item.dateKey}')" class="py-2 rounded-xl bg-white dark:bg-darkCard border border-emeraldMain/35 text-emeraldMain dark:text-goldWarm font-bold text-xs">📖 حفظ</button>
+            <button onclick="openStudio(${item.page}, 'recite', '${item.dateKey}')" class="py-2 rounded-xl bg-emeraldMain text-white font-bold text-xs">🎙️ تسميع</button>
             <button onclick="toggleDateCompletion('${item.dateKey}')" class="py-2 rounded-xl bg-parchment dark:bg-darkCard border border-goldWarm/35 text-gray-700 dark:text-gray-200 font-bold text-xs">${done ? 'إلغاء' : '✅ إتمام'}</button>
           </div>
         `;
@@ -1328,43 +1703,57 @@
     }
 
     function toggleDateCompletion(key) {
+      const plan = getActivePlan();
       const item = scheduleMap[key];
-      if (!item) return;
-      if (state.completed[key]) {
-        delete state.completed[key];
-        saveState();
-        renderDashboard();
+      if (!plan || !item) return;
+
+      if (plan.completedDays[key]) {
+        delete plan.completedDays[key];
+        saveAppState();
+        renderApp();
         showToast('تم إلغاء الإتمام');
       } else {
-        state.completed[key] = { page: item.page, accuracy: 100, completedAt: Date.now() };
-        saveState();
-        renderDashboard();
-        showEncouragementModal(item.label, item.date, 100);
+        plan.completedDays[key] = { accuracy: 100, memorizedAt: Date.now(), pagesLabel: item.label, mistakesCount: 0 };
+        saveAppState();
+        renderApp();
+        showEncouragementModal(item.label, 100);
       }
     }
 
     /* =========================================================================
-       UNIFIED MADINAH MUSHAF ENGINE (alquran.cloud + localStorage cache)
+       9. UNIFIED MADINAH MUSHAF ENGINE (MEMORIZATION & RECITATION)
        ========================================================================= */
     async function fetchMushafPage(page) {
-      const cacheKey = `motken_page_cache_${page}`;
+      if (pageMemoryCache[page]) return pageMemoryCache[page];
+      const cacheKey = `motken_page_v1_${page}`;
       try {
         const cached = localStorage.getItem(cacheKey);
-        if (cached) return JSON.parse(cached);
+        if (cached) {
+          const parsed = JSON.parse(cached);
+          pageMemoryCache[page] = parsed;
+          return parsed;
+        }
       } catch (e) {}
 
-      const res = await fetch(`https://api.alquran.cloud/v1/page/${page}/quran-uthmani`);
-      if (!res.ok) throw new Error('Network error');
-      const data = await res.json();
-      const ayahs = data?.data?.ayahs || [];
-      try { localStorage.setItem(cacheKey, JSON.stringify(ayahs)); } catch (e) {}
-      return ayahs;
+      try {
+        const res = await fetch(`https://api.alquran.cloud/v1/page/${page}/quran-uthmani`);
+        if (!res.ok) throw new Error('Network error');
+        const data = await res.json();
+        const ayahs = data?.data?.ayahs || [];
+        pageMemoryCache[page] = ayahs;
+        try { localStorage.setItem(cacheKey, JSON.stringify(ayahs)); } catch (e) {}
+        return ayahs;
+      } catch (e) {
+        if (page === 604) return OFFLINE_FALLBACK_604;
+        throw e;
+      }
     }
 
     async function loadMushafPage(page) {
       currentPage = Math.max(1, Math.min(604, page));
       stopAudio();
       stopMic();
+      tempRevealAll = false;
 
       document.getElementById('mushafLoading').classList.remove('hidden');
       document.getElementById('mushafContent').classList.add('hidden');
@@ -1408,12 +1797,12 @@
     function renderMushafContent() {
       const box = document.getElementById('mushafContent');
       box.innerHTML = '';
-      box.style.fontSize = `${state.mushafFontSize}px`;
+      box.style.fontSize = `${appState.mushafFontSize}px`;
 
       currentAyahs.forEach((a, aIdx) => {
         if (a.numberInSurah === 1) {
           const banner = document.createElement('div');
-          banner.className = 'surah-banner my-3 py-1 px-4 text-center font-quran text-emeraldMain dark:text-goldBright font-bold';
+          banner.className = 'surah-banner my-3 py-1 px-4 text-center font-quran text-emeraldMain dark:text-goldWarm font-bold';
           banner.textContent = `✦ ${a.surah.name} ✦`;
           box.appendChild(banner);
 
@@ -1427,11 +1816,10 @@
 
         const span = document.createElement('span');
         span.className = `ayah-span ${studioMode === 'memorize' && aIdx === activeAyahIdx ? 'active-ayah' : ''}`;
-        span.dataset.ayahIdx = aIdx;
 
-        if (studioMode === 'memorize') {
+        if (studioMode === 'memorize' || tempRevealAll) {
           span.textContent = a._cleanText + ' ';
-          span.onclick = () => playSingleAyah(aIdx);
+          if (studioMode === 'memorize') span.onclick = () => playSingleAyah(aIdx);
         } else {
           a._words.forEach(w => {
             const ws = document.createElement('span');
@@ -1453,7 +1841,6 @@
         endSym.className = 'ayah-end-symbol';
         endSym.textContent = `﴿${toArNum(a.numberInSurah)}﴾ `;
         span.appendChild(endSym);
-
         box.appendChild(span);
       });
     }
@@ -1473,13 +1860,13 @@
       const isMemo = studioMode === 'memorize';
       const item = currentSessionDateKey ? scheduleMap[currentSessionDateKey] : null;
       document.getElementById('studioModeTitle').textContent = isMemo ? '📖 حفظ الورد — مصحف المدينة' : '🎙️ تسميع الورد — مصحف المدينة';
-      document.getElementById('studioDateSub').textContent = item ? `${formatArabicFullDate(item.date)} • ${item.label}` : `تلاوة حرة • ص ${toArNum(currentPage)}`;
+      document.getElementById('studioDateSub').textContent = item ? `${formatArabicFullDate(item.date)} • ${item.label}` : `حفظ وتسميع حر • ص ${toArNum(currentPage)}`;
       document.getElementById('memoBottomBar').classList.toggle('hidden', !isMemo);
       document.getElementById('reciteBottomBar').classList.toggle('hidden', isMemo);
-      document.getElementById('reciterSelect').value = state.reciter || 'Husary_128kbps';
+      document.getElementById('reciterSelect').value = appState.reciter || 'Husary_128kbps';
       document.getElementById('studioHelperTip').textContent = isMemo
         ? '💡 اضغط على أي آية للاستماع إليها وتكرارها بصوت الشيخ'
-        : '💡 اضغط الميكروفون للتسميع الصوتي، أو اضغط على أي كلمة مخفية لكشفها';
+        : '💡 اضغط الميكروفون للتسميع الصوتي، أو اضغط على الكلمات المخفية لكشفها';
     }
 
     function switchToRecitationFromMemo() {
@@ -1491,19 +1878,26 @@
       showToast('🎙️ وضع التسميع جاهز');
     }
 
+    function switchToMemoFromRecitation() {
+      stopMic();
+      studioMode = 'memorize';
+      updateStudioUI();
+      renderMushafContent();
+    }
+
     function exitStudio() {
       stopAudio();
       stopMic();
       document.getElementById('studioView').classList.add('hidden');
       document.getElementById('mainHeader').classList.remove('hidden');
       document.getElementById('dashboardView').classList.remove('hidden');
-      renderDashboard();
+      renderApp();
     }
 
     function adjustMushafFont(d) {
-      state.mushafFontSize = Math.max(18, Math.min(36, state.mushafFontSize + d));
-      saveState();
-      document.getElementById('mushafContent').style.fontSize = `${state.mushafFontSize}px`;
+      appState.mushafFontSize = Math.max(18, Math.min(36, appState.mushafFontSize + d));
+      saveAppState();
+      document.getElementById('mushafContent').style.fontSize = `${appState.mushafFontSize}px`;
     }
 
     function navigateMushafPage(d) {
@@ -1515,19 +1909,27 @@
     }
 
     /* =========================================================================
-       AUDIO PLAYER (7 TOP RECITERS)
+       10. AUDIO PLAYER (7 RECITERS + REPEAT + SPEED)
        ========================================================================= */
     function getAyahAudioUrl(surahNum, ayahNum) {
-      const reciter = state.reciter || 'Husary_128kbps';
+      const reciter = appState.reciter || 'Husary_128kbps';
       return `https://everyayah.com/data/${reciter}/${String(surahNum).padStart(3, '0')}${String(ayahNum).padStart(3, '0')}.mp3`;
     }
     function onReciterChange() {
-      state.reciter = document.getElementById('reciterSelect').value;
-      saveState();
+      appState.reciter = document.getElementById('reciterSelect').value;
+      saveAppState();
       if (isPlaying && activeAyahIdx >= 0) playAyahAtIndex(activeAyahIdx);
     }
     function onRepeatChange() { repeatLimit = Number(document.getElementById('repeatAyahSelect').value) || 1; repeatCount = 0; }
     function onSpeedChange() { audioEl.playbackRate = Number(document.getElementById('speedSelect').value) || 1; }
+    function toggleRepeatPage() {
+      repeatPageMode = !repeatPageMode;
+      const btn = document.getElementById('repeatPageBtn');
+      btn.className = repeatPageMode
+        ? 'px-2.5 py-2 rounded-xl text-xs font-bold bg-emeraldMain text-white border border-goldWarm'
+        : 'px-2.5 py-2 rounded-xl text-xs font-bold bg-parchment dark:bg-darkSurface border border-goldWarm/40 text-emeraldDeep dark:text-gray-200';
+      showToast(repeatPageMode ? '🔁 تم تفعيل تكرار الصفحة' : 'تم إيقاف تكرار الصفحة');
+    }
     function playSingleAyah(idx) { isPlaying = true; repeatCount = 0; playAyahAtIndex(idx); }
     function playAyahAtIndex(idx) {
       if (!currentAyahs.length || idx < 0 || idx >= currentAyahs.length) { stopAudio(); return; }
@@ -1559,16 +1961,18 @@
       else {
         repeatCount = 0;
         if (activeAyahIdx + 1 < currentAyahs.length) playAyahAtIndex(activeAyahIdx + 1);
+        else if (repeatPageMode) playAyahAtIndex(0);
         else { stopAudio(); showToast('✓ انتهت تلاوة الصفحة'); }
       }
     });
 
     /* =========================================================================
-       RECITATION ENGINE (WEB SPEECH API + TAP-TO-PEEK)
+       11. RECITATION ENGINE (WEB SPEECH API + HINTS + MISTAKE LOGGING)
        ========================================================================= */
     function initRecitationState() {
       revealedSet = new Set();
       peekedSet = new Set();
+      tempRevealAll = false;
       wordPointer = 0;
       sessionMistakes = 0;
       updateLiveAccuracy();
@@ -1580,6 +1984,23 @@
       while (wordPointer < flatWords.length && revealedSet.has(wordPointer)) wordPointer++;
       renderMushafContent();
       updateLiveAccuracy();
+    }
+
+    function hintThreeWords() {
+      for (let i = 0; i < 3 && wordPointer < flatWords.length; i++) {
+        revealedSet.add(wordPointer);
+        peekedSet.add(wordPointer);
+        wordPointer++;
+        while (wordPointer < flatWords.length && revealedSet.has(wordPointer)) wordPointer++;
+      }
+      renderMushafContent();
+      updateLiveAccuracy();
+    }
+
+    function toggleTempReveal() {
+      tempRevealAll = !tempRevealAll;
+      document.getElementById('tempRevealBtn').textContent = tempRevealAll ? '🙈 إخفاء النص' : '👁️ إظهار مؤقت';
+      renderMushafContent();
     }
 
     function computeLiveAccuracy() {
@@ -1657,106 +2078,107 @@
     }
 
     function flagCurrentAyahMistake() {
+      const plan = getActivePlan();
+      if (!plan) return;
       sessionMistakes++;
       updateLiveAccuracy();
+      const frame = document.getElementById('mushafFrame');
+      frame.classList.add('shake-error');
+      setTimeout(() => frame.classList.remove('shake-error'), 350);
+      if (navigator.vibrate) navigator.vibrate(80);
+
       const w = flatWords[Math.min(wordPointer, flatWords.length - 1)];
       if (!w) return;
       const a = currentAyahs[w.ayahIdx];
       if (!a) return;
       const key = `${a.surah.number}:${a.numberInSurah}`;
-      if (!state.mistakes.some(m => m.key === key)) {
-        state.mistakes.unshift({
+      plan.mistakes = plan.mistakes || [];
+      if (!plan.mistakes.some(m => m.key === key)) {
+        plan.mistakes.unshift({
           key,
+          surahNum: a.surah.number,
           surahName: a.surah.name,
           ayahNum: a.numberInSurah,
           page: currentPage,
           text: a._cleanText
         });
-        saveState();
+        saveAppState();
       }
       showToast('🎯 تم حفظ الآية في مراجعة الأخطاء');
     }
 
     function completeWirdFromRecitation() {
+      const plan = getActivePlan();
+      if (!plan) return;
       stopMic();
       const acc = computeLiveAccuracy();
       const key = currentSessionDateKey || formatDateKey(new Date());
       const item = scheduleMap[key];
       const label = item ? item.label : `ص ${toArNum(currentPage)}`;
-      const dateObj = item ? item.date : new Date();
 
-      state.completed[key] = { page: currentPage, accuracy: acc, completedAt: Date.now() };
-      saveState();
-      showEncouragementModal(label, dateObj, acc);
+      plan.completedDays[key] = { accuracy: acc, memorizedAt: Date.now(), pagesLabel: label, mistakesCount: sessionMistakes };
+      saveAppState();
+      showEncouragementModal(label, acc);
     }
 
     /* =========================================================================
-       PROFILE, FREE STUDY, MISTAKES & ACHIEVEMENT CARD
+       12. ACHIEVEMENT CARD, FREE STUDY & MISTAKES REVIEW
        ========================================================================= */
-    function closeModal(id) { document.getElementById(id).classList.add('hidden'); }
+    function openAchievementModal() {
+      const plan = getActivePlan();
+      if (!plan) return;
+      const built = buildScheduleForPlan(plan);
+      const range = getPlanRange(plan);
+      const endObj = built.list[built.list.length - 1]?.date || new Date();
 
-    function selectGender(g) {
-      selectedGenderTemp = g;
-      document.getElementById('genderMaleBtn').className = g === 'male'
-        ? 'py-2.5 rounded-xl border-2 border-emeraldMain bg-emeraldMain text-white text-xs font-extrabold transition'
-        : 'py-2.5 rounded-xl border-2 border-goldWarm/40 bg-ivoryBg dark:bg-darkSurface text-gray-700 dark:text-gray-300 text-xs font-extrabold transition';
-      document.getElementById('genderFemaleBtn').className = g === 'female'
-        ? 'py-2.5 rounded-xl border-2 border-emeraldMain bg-emeraldMain text-white text-xs font-extrabold transition'
-        : 'py-2.5 rounded-xl border-2 border-goldWarm/40 bg-ivoryBg dark:bg-darkSurface text-gray-700 dark:text-gray-300 text-xs font-extrabold transition';
+      document.getElementById('achName').textContent = `${plan.gender === 'female' ? 'الحافظة' : 'الحافظ'}: ${plan.learnerName}`;
+      document.getElementById('achScope').textContent = range.label;
+      document.getElementById('achPages').textContent = document.getElementById('statPagesDone').textContent;
+      document.getElementById('achStreak').textContent = document.getElementById('statStreak').textContent;
+      document.getElementById('achAcc').textContent = document.getElementById('statAccuracy').textContent;
+      document.getElementById('achEndDate').textContent = `تاريخ الختم المتوقع: ${formatArabicShortDate(endObj)}`;
+      document.getElementById('achievementModal').classList.remove('hidden');
     }
 
-    function openProfileModal() {
-      const p = state.profile;
-      document.getElementById('inpName').value = p.name;
-      document.getElementById('inpAge').value = p.age;
-      selectGender(p.gender || 'male');
-      document.getElementById('inpPlan').value = p.plan;
-      document.getElementById('inpStartPage').value = p.startPage || 582;
-      document.getElementById('inpEndPage').value = p.endPage || 604;
-      document.getElementById('inpPace').value = String(p.pace || 1);
-      document.getElementById('inpWirdTime').value = p.wirdTime;
-      document.getElementById('inpStartDate').value = p.startDate;
-      onPlanScopeChange();
-      document.getElementById('profileModal').classList.remove('hidden');
-    }
+    function downloadAchievementPNG() {
+      const plan = getActivePlan();
+      if (!plan) return;
+      const canvas = document.getElementById('cardCanvas');
+      const ctx = canvas.getContext('2d');
+      const W = canvas.width, H = canvas.height;
+      const grad = ctx.createLinearGradient(0, 0, W, H);
+      grad.addColorStop(0, '#0f4c3a'); grad.addColorStop(1, '#0a3629');
+      ctx.fillStyle = grad; ctx.fillRect(0, 0, W, H);
 
-    function onPlanScopeChange() {
-      document.getElementById('customPlanFields').classList.toggle('hidden', document.getElementById('inpPlan').value !== 'custom');
-      updateEstimatedEndDate();
-    }
+      ctx.strokeStyle = '#d4a234'; ctx.lineWidth = 8; ctx.strokeRect(22, 22, W - 44, H - 44);
+      ctx.lineWidth = 2; ctx.strokeRect(36, 36, W - 72, H - 72);
 
-    function updateEstimatedEndDate() {
-      const temp = {
-        plan: document.getElementById('inpPlan').value,
-        startPage: Number(document.getElementById('inpStartPage').value),
-        endPage: Number(document.getElementById('inpEndPage').value)
-      };
-      const cfg = getPlanScopeConfig(temp);
-      const pages = Math.abs(cfg.endPage - cfg.startPage) + 1;
-      const pace = Number(document.getElementById('inpPace').value) || 1;
-      const days = Math.ceil(pages / pace);
-      const startVal = document.getElementById('inpStartDate').value || formatDateKey(new Date());
-      const endObj = addDays(parseDateKey(startVal), days - 1);
-      document.getElementById('estimatedEndDateText').textContent = `${formatArabicShortDate(endObj)} (${toArNum(days)} يوم)`;
-    }
+      ctx.fillStyle = '#e6be5a'; ctx.font = 'bold 34px Cairo, sans-serif'; ctx.textAlign = 'center';
+      ctx.fillText('مُتْقِن — مصحف التسميع', W / 2, 105);
+      ctx.fillStyle = '#ffffff'; ctx.font = 'bold 42px Cairo, sans-serif';
+      ctx.fillText(`كارت إنجاز: ${plan.learnerName}`, W / 2, 175);
+      ctx.fillStyle = '#d1fae5'; ctx.font = '600 24px Cairo, sans-serif';
+      ctx.fillText(getPlanRange(plan).label, W / 2, 225);
 
-    function saveProfileSettings() {
-      state.profile = {
-        name: document.getElementById('inpName').value.trim() || 'حافظ القرآن',
-        gender: selectedGenderTemp,
-        age: Number(document.getElementById('inpAge').value) || 25,
-        plan: document.getElementById('inpPlan').value,
-        startPage: Number(document.getElementById('inpStartPage').value) || 582,
-        endPage: Number(document.getElementById('inpEndPage').value) || 604,
-        pace: Number(document.getElementById('inpPace').value) || 1,
-        wirdTime: document.getElementById('inpWirdTime').value,
-        startDate: document.getElementById('inpStartDate').value || formatDateKey(new Date())
-      };
-      saveState();
-      closeModal('profileModal');
-      renderDashboard();
-      // Automatically open the Big Motivational Welcome Letter on plan creation/save
-      openWelcomeLetter();
+      const stats = [
+        { val: document.getElementById('statPagesDone').textContent, label: 'صفحة محفوظة' },
+        { val: document.getElementById('statStreak').textContent, label: 'سلسلة الأيام' },
+        { val: document.getElementById('statAccuracy').textContent, label: 'متوسط الدقة' }
+      ];
+      const boxW = 210, boxH = 120, gap = 24, sx = (W - (3 * boxW + 2 * gap)) / 2;
+      stats.forEach((st, i) => {
+        const x = sx + i * (boxW + gap), y = 285;
+        ctx.fillStyle = 'rgba(255,255,255,0.1)'; ctx.fillRect(x, y, boxW, boxH);
+        ctx.strokeStyle = 'rgba(212,162,52,0.7)'; ctx.lineWidth = 2; ctx.strokeRect(x, y, boxW, boxH);
+        ctx.fillStyle = '#e6be5a'; ctx.font = 'bold 34px Cairo, sans-serif'; ctx.fillText(st.val, x + boxW / 2, y + 58);
+        ctx.fillStyle = '#ffffff'; ctx.font = '600 20px Cairo, sans-serif'; ctx.fillText(st.label, x + boxW / 2, y + 98);
+      });
+
+      const link = document.createElement('a');
+      link.download = `motken-${plan.learnerName}.png`;
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+      showToast('✓ تم حفظ كارت الإنجاز');
     }
 
     function openFreeStudyModal() {
@@ -1769,55 +2191,46 @@
           sSel.appendChild(o);
         });
       }
-      const jSel = document.getElementById('freeJuzSelect');
-      if (!jSel.options.length) {
-        JUZ_PAGES.forEach((p, idx) => {
-          const o = document.createElement('option');
-          o.value = p;
-          o.textContent = `الجزء ${toArNum(idx + 1)} (ص ${toArNum(p)})`;
-          jSel.appendChild(o);
-        });
-      }
       document.getElementById('freeStudyModal').classList.remove('hidden');
     }
 
     function setFreeTab(tab) {
       freeTab = tab;
-      ['surah', 'page', 'juz'].forEach(t => {
-        const cap = t.charAt(0).toUpperCase() + t.slice(1);
-        document.getElementById(`freeTab${cap}`).className = t === tab
-          ? 'py-1.5 rounded-lg text-xs font-bold bg-emeraldMain text-white'
-          : 'py-1.5 rounded-lg text-xs font-bold text-emeraldDeep dark:text-gray-300';
-        document.getElementById(`free${cap}Box`).classList.toggle('hidden', t !== tab);
-      });
+      document.getElementById('freeTabSurah').className = tab === 'surah' ? 'py-1.5 rounded-lg text-xs font-bold bg-emeraldMain text-white' : 'py-1.5 rounded-lg text-xs font-bold text-emeraldDeep dark:text-gray-300';
+      document.getElementById('freeTabPage').className = tab === 'page' ? 'py-1.5 rounded-lg text-xs font-bold bg-emeraldMain text-white' : 'py-1.5 rounded-lg text-xs font-bold text-emeraldDeep dark:text-gray-300';
+      document.getElementById('freeSurahBox').classList.toggle('hidden', tab !== 'surah');
+      document.getElementById('freePageBox').classList.toggle('hidden', tab !== 'page');
     }
 
     function launchFreeStudy(mode) {
-      let page = 604;
-      if (freeTab === 'surah') page = Number(document.getElementById('freeSurahSelect').value);
-      else if (freeTab === 'page') page = Math.max(1, Math.min(604, Number(document.getElementById('freePageInput').value) || 604));
-      else page = Number(document.getElementById('freeJuzSelect').value);
+      const page = freeTab === 'surah'
+        ? Number(document.getElementById('freeSurahSelect').value)
+        : Math.max(1, Math.min(604, Number(document.getElementById('freePageInput').value) || 604));
       closeModal('freeStudyModal');
       openStudio(page, mode, null);
     }
 
     function openMistakesModal() {
+      const plan = getActivePlan();
+      if (!plan) return;
       const box = document.getElementById('mistakesListContainer');
       box.innerHTML = '';
-      if (!state.mistakes.length) {
-        box.innerHTML = `<div class="text-center py-10 text-sm font-bold text-gray-500">🎉 لا توجد أخطاء مسجلة حالياً</div>`;
+      const mistakes = plan.mistakes || [];
+
+      if (!mistakes.length) {
+        box.innerHTML = `<div class="text-center py-10 text-sm font-bold text-gray-500">🎉 لا توجد أخطاء مسجلة في هذه الخطة حالياً</div>`;
       } else {
-        state.mistakes.forEach((m, idx) => {
+        mistakes.forEach((m, idx) => {
           const div = document.createElement('div');
           div.className = 'p-3.5 rounded-2xl bg-ivoryBg dark:bg-darkSurface border border-goldWarm/30 space-y-2';
           div.innerHTML = `
-            <div class="flex items-center justify-between text-xs font-extrabold text-emeraldMain dark:text-goldBright">
+            <div class="flex items-center justify-between text-xs font-extrabold text-emeraldMain dark:text-goldWarm">
               <span>${m.surahName} • آية ${toArNum(m.ayahNum)} (ص ${toArNum(m.page)})</span>
-              <button onclick="removeMistake(${idx})" class="text-rose-600">تم الإتقان ✓</button>
+              <button onclick="removeMistake(${idx})" class="text-emerald-700 dark:text-emerald-300">تمت المراجعة ✓</button>
             </div>
             <p class="font-quran text-xl leading-loose text-gray-800 dark:text-gray-100">${m.text}</p>
             <div class="flex gap-2">
-              <button onclick="closeModal('mistakesModal'); openStudio(${m.page}, 'memorize', null)" class="flex-1 py-1.5 rounded-xl bg-white dark:bg-darkCard border border-emeraldMain/30 text-xs font-bold text-emeraldMain dark:text-goldBright">📖 حفظ</button>
+              <button onclick="playMistakeAudio(${m.surahNum || 1}, ${m.ayahNum || 1})" class="flex-1 py-1.5 rounded-xl bg-parchment dark:bg-darkCard border border-goldWarm/40 text-xs font-bold text-emeraldMain dark:text-goldWarm">🔊 استماع</button>
               <button onclick="closeModal('mistakesModal'); openStudio(${m.page}, 'recite', null)" class="flex-1 py-1.5 rounded-xl bg-emeraldMain text-white text-xs font-bold">🎙️ تسميع</button>
             </div>
           `;
@@ -1827,72 +2240,39 @@
       document.getElementById('mistakesModal').classList.remove('hidden');
     }
 
-    function removeMistake(idx) {
-      state.mistakes.splice(idx, 1);
-      saveState();
-      openMistakesModal();
-      renderDashboard();
+    function playMistakeAudio(surahNum, ayahNum) {
+      audioEl.src = getAyahAudioUrl(surahNum, ayahNum);
+      audioEl.play().catch(() => showToast('تعذر تشغيل الصوت'));
     }
 
-    function generateAchievementCard() {
-      const canvas = document.getElementById('cardCanvas');
-      const ctx = canvas.getContext('2d');
-      const W = canvas.width, H = canvas.height;
-      const grad = ctx.createLinearGradient(0, 0, W, H);
-      grad.addColorStop(0, '#0b5338');
-      grad.addColorStop(1, '#083d29');
-      ctx.fillStyle = grad;
-      ctx.fillRect(0, 0, W, H);
-
-      ctx.strokeStyle = '#d4a843'; ctx.lineWidth = 8; ctx.strokeRect(22, 22, W - 44, H - 44);
-      ctx.lineWidth = 2; ctx.strokeRect(36, 36, W - 72, H - 72);
-
-      ctx.fillStyle = '#e6be5a'; ctx.font = 'bold 34px Cairo, sans-serif'; ctx.textAlign = 'center';
-      ctx.fillText('مُتْقِن — مصحف التسميع', W / 2, 105);
-      ctx.fillStyle = '#ffffff'; ctx.font = 'bold 42px Cairo, sans-serif';
-      ctx.fillText(`كارت إنجاز: ${state.profile.name}`, W / 2, 175);
-      ctx.fillStyle = '#d1fae5'; ctx.font = '600 24px Cairo, sans-serif';
-      ctx.fillText(getPlanScopeConfig(state.profile).label, W / 2, 225);
-
-      const stats = [
-        { val: document.getElementById('statPagesDone').textContent, label: 'صفحة محفوظة' },
-        { val: document.getElementById('statStreak').textContent, label: 'سلسلة الأيام' },
-        { val: document.getElementById('statAccuracy').textContent, label: 'متوسط الدقة' }
-      ];
-      const boxW = 200, boxH = 120, gap = 24;
-      const sx = (W - (3 * boxW + 2 * gap)) / 2;
-      stats.forEach((st, i) => {
-        const x = sx + i * (boxW + gap), y = 285;
-        ctx.fillStyle = 'rgba(255,255,255,0.1)'; ctx.fillRect(x, y, boxW, boxH);
-        ctx.strokeStyle = 'rgba(212,168,67,0.65)'; ctx.lineWidth = 2; ctx.strokeRect(x, y, boxW, boxH);
-        ctx.fillStyle = '#e6be5a'; ctx.font = 'bold 34px Cairo, sans-serif'; ctx.fillText(st.val, x + boxW / 2, y + 58);
-        ctx.fillStyle = '#ffffff'; ctx.font = '600 20px Cairo, sans-serif'; ctx.fillText(st.label, x + boxW / 2, y + 98);
-      });
-
-      const link = document.createElement('a');
-      link.download = 'motken-achievement.png';
-      link.href = canvas.toDataURL('image/png');
-      link.click();
-      showToast('✓ تم حفظ كارت الإنجاز');
+    function removeMistake(idx) {
+      const plan = getActivePlan();
+      if (!plan) return;
+      plan.mistakes.splice(idx, 1);
+      saveAppState();
+      openMistakesModal();
+      renderApp();
     }
 
     /* =========================================================================
-       DARK MODE & INIT
+       13. DARK MODE & INITIALIZATION
        ========================================================================= */
     function applyDarkMode() {
-      document.documentElement.classList.toggle('dark', !!state.darkMode);
-      document.getElementById('darkModeBtn').textContent = state.darkMode ? '☀️' : '🌙';
+      document.documentElement.classList.toggle('dark', !!appState.darkMode);
+      const btn = document.getElementById('darkModeBtn');
+      if (btn) btn.textContent = appState.darkMode ? '☀️' : '🌙';
     }
-    function toggleDarkMode() { state.darkMode = !state.darkMode; saveState(); applyDarkMode(); }
+    function toggleDarkMode() {
+      appState.darkMode = !appState.darkMode;
+      saveAppState();
+      applyDarkMode();
+    }
 
     window.addEventListener('DOMContentLoaded', () => {
       applyDarkMode();
-      renderDashboard();
-      // Automatically show Welcome Letter on first open of the plan
-      if (!state.welcomeSeen) {
-        setTimeout(() => openWelcomeLetter(), 350);
-      }
+      renderApp();
     });
   </script>
 </body>
-          </html>
+</html>
+```
